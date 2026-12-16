@@ -1,8 +1,14 @@
 import { MetadataRoute } from "next";
 import { allSEOPages } from "@/data/seo-pages";
+import { indexableSlugs } from "@/data/seo/triage-decisions";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://www.westendevent.com";
+
+  // Deterministic baseline timestamp for content freshness signaling
+  const staticLastMod = new Date("2026-03-01T00:00:00.000Z");
+  const hubLastMod = new Date("2026-03-15T00:00:00.000Z");
+  const pageLastMod = new Date("2026-03-10T00:00:00.000Z");
 
   const staticRoutes = [
     { path: "", priority: 1.0, changeFrequency: "daily" as const },
@@ -18,26 +24,32 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const staticEntries: MetadataRoute.Sitemap = staticRoutes.map((r) => ({
     url: `${baseUrl}${r.path}`,
-    lastModified: new Date(),
+    lastModified: staticLastMod,
     changeFrequency: r.changeFrequency,
     priority: r.priority
   }));
 
-  const programmaticEntries: MetadataRoute.Sitemap = allSEOPages.map((page) => {
-    let priority = 0.85;
-    if (page.pageType === "hub") {
-      priority = 0.95;
-    } else if (page.pageType === "pillar") {
-      priority = 0.9;
-    }
+  // Only indexable pages are submitted to search crawlers (triage consolidation)
+  const programmaticEntries: MetadataRoute.Sitemap = allSEOPages
+    .filter((page) => indexableSlugs.has(page.slug))
+    .map((page) => {
+      let priority = 0.85;
+      let lastModified = pageLastMod;
 
-    return {
-      url: `${baseUrl}/${page.slug}`,
-      lastModified: new Date(),
-      changeFrequency: "weekly" as const,
-      priority
-    };
-  });
+      if (page.pageType === "hub") {
+        priority = 0.95;
+        lastModified = hubLastMod;
+      } else if (page.pageType === "pillar") {
+        priority = 0.9;
+      }
+
+      return {
+        url: `${baseUrl}/${page.slug}`,
+        lastModified,
+        changeFrequency: "weekly" as const,
+        priority
+      };
+    });
 
   return [...staticEntries, ...programmaticEntries];
 }

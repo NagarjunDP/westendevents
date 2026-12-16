@@ -1,26 +1,26 @@
-"use client";
-
-import React, { useState } from "react";
+import React from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { SEOPageData } from "@/data/seo/types";
 import { buildPageSchemas, getBreadcrumbsForPage } from "@/lib/seo-utils";
+import { LandingPageForm } from "./LandingPageForm";
+import { LandingPageFaq } from "./LandingPageFaq";
 import {
   MapPin,
   Phone,
-  Calendar,
   Users,
   CheckCircle2,
-  ChevronDown,
   Star,
-  Clock,
   ShieldCheck,
-  Send,
   MessageCircle,
   Building2,
   Navigation,
   ArrowRight,
-  Sparkles
+  Sparkles,
+  Clock,
+  Calendar,
+  AlertTriangle,
+  FileText
 } from "lucide-react";
 
 interface LandingPageLayoutProps {
@@ -30,16 +30,6 @@ interface LandingPageLayoutProps {
 export function LandingPageLayout({ data }: LandingPageLayoutProps) {
   const schemas = buildPageSchemas(data);
   const breadcrumbs = getBreadcrumbsForPage(data);
-  const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(0);
-  const [formSubmitted, setFormSubmitted] = useState(false);
-  const [formData, setFormData] = useState({
-    name: "",
-    phone: "",
-    eventType: data.serviceCategory,
-    date: "",
-    guestCount: "",
-    venue: ""
-  });
 
   // Normalize dual schemas into unified local variables
   const serviceItems = data.serviceBreakdown ?? data.serviceFeatures ?? [];
@@ -74,14 +64,6 @@ export function LandingPageLayout({ data }: LandingPageLayoutProps) {
     answer: f.answer ?? [f.directAnswer, f.detailedAnswer].filter(Boolean).join(" "),
   }));
 
-  const handleFormSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    setFormSubmitted(true);
-    // WhatsApp prefilled link fallback
-    const message = `Hello Westend Events! I'm interested in ${data.targetKeyword} in ${data.location}. My Name: ${formData.name}, Phone: ${formData.phone}, Date: ${formData.date || "TBD"}, Guests: ${formData.guestCount || "TBD"}, Venue: ${formData.venue || "TBD"}.`;
-    const encoded = encodeURIComponent(message);
-    window.open(`https://wa.me/919923590038?text=${encoded}`, "_blank");
-  };
 
   return (
     <div className="bg-[#0A0705] text-[#FAF6EF] min-h-screen font-sans selection:bg-[var(--color-brand-gold)] selection:text-black">
@@ -94,10 +76,12 @@ export function LandingPageLayout({ data }: LandingPageLayoutProps) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schemas.breadcrumbSchema) }}
       />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(schemas.faqSchema) }}
-      />
+      {schemas.faqSchema && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(schemas.faqSchema) }}
+        />
+      )}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schemas.serviceSchema) }}
@@ -150,6 +134,23 @@ export function LandingPageLayout({ data }: LandingPageLayoutProps) {
                 {data.h1}
               </h1>
 
+              {/* Author Byline & Freshness */}
+              {(data.authorByline || data.lastUpdated) && (
+                <div className="flex flex-wrap items-center gap-3 text-xs font-mono text-gray-400">
+                  {data.authorByline && (
+                    <span>
+                      Editorial Planner: <strong className="text-white">{data.authorByline.name}</strong> ({data.authorByline.role})
+                    </span>
+                  )}
+                  {data.lastUpdated && (
+                    <span className="inline-flex items-center gap-1 text-[var(--color-brand-gold)]">
+                      <Clock className="w-3.5 h-3.5" />
+                      <span>Last Updated: {data.lastUpdated}</span>
+                    </span>
+                  )}
+                </div>
+              )}
+
               {/* Verified Authority Bar */}
               <div className="flex flex-wrap items-center gap-4 text-xs font-mono text-gray-300">
                 <div className="flex items-center gap-1.5 text-[#F5B041]">
@@ -172,6 +173,19 @@ export function LandingPageLayout({ data }: LandingPageLayoutProps) {
                   <span>{data.location}, Maharashtra</span>
                 </div>
               </div>
+
+              {/* Direct Answer Block (AEO / Answer Engines) */}
+              {data.directAnswer && (
+                <div className="p-4 sm:p-5 rounded-2xl bg-[#17100B] border-l-4 border-[var(--color-brand-gold)] border border-[#2B1D12] text-xs sm:text-sm text-gray-200 leading-relaxed shadow-lg">
+                  <div className="flex items-center gap-2 mb-2">
+                    <Sparkles className="w-4 h-4 text-[var(--color-brand-gold)]" />
+                    <span className="font-mono text-[11px] uppercase tracking-wider text-[var(--color-brand-gold)] font-bold">
+                      Direct Answer &amp; Quick Takeaways
+                    </span>
+                  </div>
+                  <p className="font-light">{data.directAnswer}</p>
+                </div>
+              )}
 
               {/* Comprehensive Local Intro Copy */}
               <p className="text-sm sm:text-base text-gray-300 leading-relaxed font-light">
@@ -233,106 +247,13 @@ export function LandingPageLayout({ data }: LandingPageLayoutProps) {
                   </p>
                 </div>
 
-                {formSubmitted ? (
-                  <div className="p-6 rounded-2xl bg-[#1F170E] border border-[var(--color-brand-gold)] text-center space-y-3">
-                    <CheckCircle2 className="w-10 h-10 text-[var(--color-brand-gold)] mx-auto" />
-                    <h4 className="font-serif text-lg font-bold text-white">Inquiry Received!</h4>
-                    <p className="text-xs text-gray-300">
-                      We have opened WhatsApp with your details. Our lead director will connect shortly.
-                    </p>
-                    <button
-                      onClick={() => setFormSubmitted(false)}
-                      className="text-xs text-[var(--color-brand-gold)] underline hover:text-white"
-                    >
-                      Send another request
-                    </button>
-                  </div>
-                ) : (
-                  <form onSubmit={handleFormSubmit} className="space-y-3.5">
-                    <div>
-                      <label className="block text-[11px] font-mono text-gray-300 uppercase tracking-wider mb-1">
-                        Full Name *
-                      </label>
-                      <input
-                        type="text"
-                        required
-                        value={formData.name}
-                        onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                        placeholder="e.g. Rahul Sharma"
-                        className="w-full px-3.5 py-2.5 rounded-xl bg-[#090604] border border-[#2B2117] text-white text-xs placeholder:text-gray-600 focus:outline-none focus:border-[var(--color-brand-gold)] transition-colors"
-                      />
-                    </div>
-
-                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                      <div>
-                        <label className="block text-[11px] font-mono text-gray-300 uppercase tracking-wider mb-1">
-                          Phone / WhatsApp *
-                        </label>
-                        <input
-                          type="tel"
-                          required
-                          value={formData.phone}
-                          onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                          placeholder="+91 98765 43210"
-                          className="w-full px-3.5 py-2.5 rounded-xl bg-[#090604] border border-[#2B2117] text-white text-xs placeholder:text-gray-600 focus:outline-none focus:border-[var(--color-brand-gold)] transition-colors"
-                        />
-                      </div>
-
-                      <div>
-                        <label className="block text-[11px] font-mono text-gray-300 uppercase tracking-wider mb-1">
-                          Estimated Date
-                        </label>
-                        <input
-                          type="date"
-                          value={formData.date}
-                          onChange={(e) => setFormData({ ...formData, date: e.target.value })}
-                          className="w-full px-3.5 py-2.5 rounded-xl bg-[#090604] border border-[#2B2117] text-white text-xs focus:outline-none focus:border-[var(--color-brand-gold)] transition-colors"
-                        />
-                      </div>
-                    </div>
-
-                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                      <div>
-                        <label className="block text-[11px] font-mono text-gray-300 uppercase tracking-wider mb-1">
-                          Guest Count
-                        </label>
-                        <input
-                          type="text"
-                          value={formData.guestCount}
-                          onChange={(e) => setFormData({ ...formData, guestCount: e.target.value })}
-                          placeholder="e.g. 150 - 250"
-                          className="w-full px-3.5 py-2.5 rounded-xl bg-[#090604] border border-[#2B2117] text-white text-xs placeholder:text-gray-600 focus:outline-none focus:border-[var(--color-brand-gold)] transition-colors"
-                        />
-                      </div>
-
-                      <div>
-                        <label className="block text-[11px] font-mono text-gray-300 uppercase tracking-wider mb-1">
-                          Preferred Venue
-                        </label>
-                        <input
-                          type="text"
-                          value={formData.venue}
-                          onChange={(e) => setFormData({ ...formData, venue: e.target.value })}
-                          placeholder="Resort or Need Advice"
-                          className="w-full px-3.5 py-2.5 rounded-xl bg-[#090604] border border-[#2B2117] text-white text-xs placeholder:text-gray-600 focus:outline-none focus:border-[var(--color-brand-gold)] transition-colors"
-                        />
-                      </div>
-                    </div>
-
-                    <button
-                      type="submit"
-                      className="w-full py-3.5 rounded-xl bg-gradient-to-r from-[var(--color-brand-gold)] via-[#E0C068] to-[var(--color-brand-gold)] text-[#0E0A07] font-bold text-xs uppercase tracking-widest hover:brightness-110 transition-all duration-300 shadow-lg mt-2 flex items-center justify-center gap-2"
-                    >
-                      <Send className="w-3.5 h-3.5" />
-                      <span>Get Instant Proposal on WhatsApp</span>
-                    </button>
-
-                    <p className="text-[10px] text-gray-500 text-center">
-                      🔒 No spam. We respect your privacy. In-house quotation provided directly.
-                    </p>
-                  </form>
-                )}
+                <LandingPageForm
+                  targetKeyword={data.targetKeyword}
+                  location={data.location}
+                  serviceCategory={data.serviceCategory}
+                />
               </div>
+
             </div>
 
           </div>
@@ -435,6 +356,142 @@ export function LandingPageLayout({ data }: LandingPageLayoutProps) {
           </div>
         </div>
       </section>
+
+      {/* 5B. Venue Comparison Matrix (Phase 2) */}
+      {data.venueComparison && data.venueComparison.length > 0 && (
+        <section className="py-16 md:py-24 border-b border-[#22180F] bg-[#0C0805]">
+          <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="text-center max-w-3xl mx-auto mb-12">
+              <span className="text-[10px] font-mono text-[var(--color-brand-gold)] uppercase tracking-[0.25em] font-bold block mb-2">
+                COMPARATIVE VENUE MATRIX
+              </span>
+              <h2 className="font-serif text-2xl sm:text-3xl md:text-4xl font-bold text-white">
+                {data.venueComparisonTitle || `Venue Comparison & Honest Pros & Cons in ${data.location}`}
+              </h2>
+              <p className="text-xs sm:text-sm text-gray-400 mt-3 font-light">
+                Objective on-ground evaluation by Westend Events production engineers. No sponsored listings.
+              </p>
+            </div>
+
+            <div className="overflow-x-auto rounded-2xl border border-[#271C12]">
+              <table className="w-full text-left text-xs sm:text-sm text-gray-300">
+                <thead className="bg-[#17100B] text-[var(--color-brand-gold)] font-mono text-[11px] uppercase tracking-wider border-b border-[#271C12]">
+                  <tr>
+                    <th className="p-4 sm:p-5">Venue Property</th>
+                    <th className="p-4 sm:p-5">Capacity</th>
+                    <th className="p-4 sm:p-5">Best Suited For</th>
+                    <th className="p-4 sm:p-5">Key Advantages (Pros)</th>
+                    <th className="p-4 sm:p-5">Constraints (Cons)</th>
+                    <th className="p-4 sm:p-5">Estimated Budget</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-[#20160E] bg-[#100B07]">
+                  {data.venueComparison.map((v, i) => (
+                    <tr key={i} className="hover:bg-[#150F0A] transition-colors">
+                      <td className="p-4 sm:p-5 font-serif font-bold text-white whitespace-nowrap">
+                        {v.venue}
+                      </td>
+                      <td className="p-4 sm:p-5 font-mono text-xs">{v.capacity}</td>
+                      <td className="p-4 sm:p-5 font-light text-gray-300">{v.bestFor}</td>
+                      <td className="p-4 sm:p-5">
+                        <ul className="space-y-1">
+                          {v.pros.map((pro, pIdx) => (
+                            <li key={pIdx} className="flex items-start gap-1.5 text-xs text-gray-300">
+                              <span className="text-[#25D366] font-bold">✓</span>
+                              <span>{pro}</span>
+                            </li>
+                          ))}
+                        </ul>
+                      </td>
+                      <td className="p-4 sm:p-5">
+                        <ul className="space-y-1">
+                          {v.cons.map((con, cIdx) => (
+                            <li key={cIdx} className="flex items-start gap-1.5 text-xs text-gray-400">
+                              <span className="text-red-400 font-bold">✕</span>
+                              <span>{con}</span>
+                            </li>
+                          ))}
+                        </ul>
+                      </td>
+                      <td className="p-4 sm:p-5 font-mono text-[var(--color-brand-gold)] font-bold whitespace-nowrap">
+                        {v.estimatedCost}
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* 5C. Practical Logistics, Curfews & Permissions Guide (Phase 2) */}
+      {data.logisticsGuide && (
+        <section className="py-16 md:py-24 border-b border-[#22180F] bg-[#0E0A07]">
+          <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="text-center max-w-3xl mx-auto mb-12">
+              <span className="text-[10px] font-mono text-[var(--color-brand-gold)] uppercase tracking-[0.25em] font-bold block mb-2">
+                REGULATORY &amp; LOGISTICAL CHECKLIST
+              </span>
+              <h2 className="font-serif text-2xl sm:text-3xl md:text-4xl font-bold text-white">
+                Practical Event Regulations in {data.location}
+              </h2>
+              <p className="text-xs sm:text-sm text-gray-400 mt-3 font-light">
+                Mandatory municipal permits, outdoor noise cutoffs, weather contingencies, and transit advice.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+              {data.logisticsGuide.noiseCurfew && (
+                <div className="p-6 rounded-2xl bg-[#140E0A] border border-[#271C12]">
+                  <div className="w-10 h-10 rounded-xl bg-[var(--color-brand-gold)]/10 text-[var(--color-brand-gold)] flex items-center justify-center mb-4">
+                    <Clock className="w-5 h-5" />
+                  </div>
+                  <h3 className="font-serif text-base font-bold text-white mb-2">Noise &amp; Music Curfew</h3>
+                  <p className="text-xs text-gray-300 leading-relaxed font-light">{data.logisticsGuide.noiseCurfew}</p>
+                </div>
+              )}
+
+              {data.logisticsGuide.monsoonNotes && (
+                <div className="p-6 rounded-2xl bg-[#140E0A] border border-[#271C12]">
+                  <div className="w-10 h-10 rounded-xl bg-[var(--color-brand-gold)]/10 text-[var(--color-brand-gold)] flex items-center justify-center mb-4">
+                    <AlertTriangle className="w-5 h-5" />
+                  </div>
+                  <h3 className="font-serif text-base font-bold text-white mb-2">Weather &amp; Monsoon Advice</h3>
+                  <p className="text-xs text-gray-300 leading-relaxed font-light">{data.logisticsGuide.monsoonNotes}</p>
+                </div>
+              )}
+
+              {data.logisticsGuide.permits && data.logisticsGuide.permits.length > 0 && (
+                <div className="p-6 rounded-2xl bg-[#140E0A] border border-[#271C12]">
+                  <div className="w-10 h-10 rounded-xl bg-[var(--color-brand-gold)]/10 text-[var(--color-brand-gold)] flex items-center justify-center mb-4">
+                    <FileText className="w-5 h-5" />
+                  </div>
+                  <h3 className="font-serif text-base font-bold text-white mb-2">Required Licenses &amp; Permits</h3>
+                  <ul className="space-y-1.5 text-xs text-gray-300 font-light">
+                    {data.logisticsGuide.permits.map((p, idx) => (
+                      <li key={idx} className="flex items-start gap-1.5">
+                        <span className="text-[var(--color-brand-gold)] font-bold">•</span>
+                        <span>{p}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+
+              {data.logisticsGuide.travelAdvice && (
+                <div className="p-6 rounded-2xl bg-[#140E0A] border border-[#271C12]">
+                  <div className="w-10 h-10 rounded-xl bg-[var(--color-brand-gold)]/10 text-[var(--color-brand-gold)] flex items-center justify-center mb-4">
+                    <Navigation className="w-5 h-5" />
+                  </div>
+                  <h3 className="font-serif text-base font-bold text-white mb-2">Transit &amp; Expressway Guide</h3>
+                  <p className="text-xs text-gray-300 leading-relaxed font-light">{data.logisticsGuide.travelAdvice}</p>
+                </div>
+              )}
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* 6. Deep Service Breakdown (4 Pillars) */}
       <section className="py-16 md:py-24 bg-[#0B0805] border-b border-[#22180F]">
@@ -592,6 +649,90 @@ export function LandingPageLayout({ data }: LandingPageLayoutProps) {
         </div>
       </section>
 
+      {/* 8B. Sample 3-Day Event Itinerary (Phase 2) */}
+      {data.itinerary && data.itinerary.length > 0 && (
+        <section className="py-16 md:py-24 border-b border-[#22180F] bg-[#0A0704]">
+          <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="text-center max-w-3xl mx-auto mb-12">
+              <span className="text-[10px] font-mono text-[var(--color-brand-gold)] uppercase tracking-[0.25em] font-bold block mb-2">
+                PRODUCTION RUN-SHEET
+              </span>
+              <h2 className="font-serif text-2xl sm:text-3xl md:text-4xl font-bold text-white">
+                {data.itineraryTitle || `Sample 3-Day Wedding Itinerary in ${data.location}`}
+              </h2>
+              <p className="text-xs sm:text-sm text-gray-400 mt-3 font-light">
+                Battle-tested celebration flow designed to maximize guest enjoyment and seamless transition between ceremonies.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+              {data.itinerary.map((dayItem, dIdx) => (
+                <div
+                  key={dIdx}
+                  className="p-6 sm:p-8 rounded-3xl bg-[#130D08] border border-[var(--color-brand-gold)]/30 hover:border-[var(--color-brand-gold)] transition-colors shadow-lg"
+                >
+                  <div className="inline-block px-3 py-1 rounded-full bg-[var(--color-brand-gold)]/15 text-[var(--color-brand-gold)] font-mono text-xs font-bold uppercase tracking-wider mb-2">
+                    {dayItem.day}
+                  </div>
+                  <h3 className="font-serif text-xl font-bold text-white mb-5">{dayItem.title}</h3>
+                  <div className="space-y-4">
+                    {dayItem.schedule.map((slot, sIdx) => (
+                      <div key={sIdx} className="border-l-2 border-[var(--color-brand-gold)]/40 pl-3.5 space-y-1">
+                        <span className="font-mono text-xs text-[var(--color-brand-gold)] font-bold block">
+                          {slot.time} — {slot.activity || slot.event}
+                        </span>
+                        <p className="text-xs text-gray-300 font-light leading-relaxed">{slot.details || slot.notes}</p>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* 8C. Real Cost Drivers & Savings Breakdown (Phase 2) */}
+      {data.costDrivers && data.costDrivers.length > 0 && (
+        <section className="py-16 md:py-24 border-b border-[#22180F] bg-[#0E0A07]">
+          <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="text-center max-w-3xl mx-auto mb-12">
+              <span className="text-[10px] font-mono text-[var(--color-brand-gold)] uppercase tracking-[0.25em] font-bold block mb-2">
+                FINANCIAL TRANSPARENCY
+              </span>
+              <h2 className="font-serif text-2xl sm:text-3xl md:text-4xl font-bold text-white">
+                {data.costDriversTitle || `What Drives Wedding Costs in ${data.location}?`}
+              </h2>
+              <p className="text-xs sm:text-sm text-gray-400 mt-3 font-light">
+                Understand where your budget goes and how in-house production saves ₹3 Lakhs to ₹8 Lakhs.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+              {data.costDrivers.map((driver, idx) => {
+                const title = driver.factor || driver.category || "Cost Factor";
+                const desc = driver.impact || driver.impactFactors || "";
+                const tip = driver.savingsTip || (driver.typicalRange ? `Estimated Range: ${driver.typicalRange}` : undefined);
+                return (
+                  <div key={idx} className="p-6 rounded-2xl bg-[#140E0A] border border-[#271C12] space-y-3">
+                    <h3 className="font-serif text-base font-bold text-white">{title}</h3>
+                    {desc && <p className="text-xs text-gray-300 font-light leading-relaxed">{desc}</p>}
+                    {tip && (
+                      <div className="p-3 rounded-xl bg-[#090604] border border-[var(--color-brand-gold)]/20 text-xs">
+                        <span className="text-[var(--color-brand-gold)] font-bold block mb-0.5">
+                          {driver.typicalRange ? "💰 Investment Range:" : "💰 Planner Savings Tip:"}
+                        </span>
+                        <span className="text-gray-300 font-light">{tip}</span>
+                      </div>
+                    )}
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        </section>
+      )}
+
       {/* 9. Real Case Study Spotlight */}
       {data.caseStudy && (
         <section className="py-16 md:py-24 border-b border-[#22180F]">
@@ -646,36 +787,7 @@ export function LandingPageLayout({ data }: LandingPageLayoutProps) {
             </p>
           </div>
 
-          <div className="max-w-3xl mx-auto space-y-4">
-            {faqItems.map((faq, i) => {
-              const isOpen = openFaqIndex === i;
-              return (
-                <div
-                  key={i}
-                  className="rounded-2xl bg-[#120D09] border border-[#271C12] overflow-hidden transition-colors"
-                >
-                  <button
-                    onClick={() => setOpenFaqIndex(isOpen ? null : i)}
-                    className="w-full p-5 sm:p-6 text-left flex items-center justify-between gap-4 group"
-                  >
-                    <span className="font-serif text-base sm:text-lg font-bold text-white group-hover:text-[var(--color-brand-gold)] transition-colors">
-                      {faq.question}
-                    </span>
-                    <ChevronDown
-                      className={`w-5 h-5 text-[var(--color-brand-gold)] shrink-0 transition-transform duration-300 ${
-                        isOpen ? "rotate-180" : ""
-                      }`}
-                    />
-                  </button>
-                  {isOpen && (
-                    <div className="px-5 pb-6 sm:px-6 sm:pb-6 pt-0 text-xs sm:text-sm text-gray-300 leading-relaxed font-light border-t border-[#1C140D]">
-                      <p className="pt-3">{faq.answer}</p>
-                    </div>
-                  )}
-                </div>
-              );
-            })}
-          </div>
+          <LandingPageFaq faqs={faqItems} />
         </div>
       </section>
 

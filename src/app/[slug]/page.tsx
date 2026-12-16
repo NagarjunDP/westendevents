@@ -2,6 +2,7 @@ import { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getAllSEOSlugs, getSEOPageBySlug } from "@/data/seo-pages";
 import { LandingPageLayout } from "@/components/seo/LandingPageLayout";
+import { noindexSlugs } from "@/data/seo/triage-decisions";
 
 interface PageProps {
   params: Promise<{ slug: string }>;
@@ -23,9 +24,20 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     };
   }
 
+  const isNoIndex = noindexSlugs.has(slug);
+
   return {
     title: page.metaTitle,
     description: page.metaDescription,
+    robots: isNoIndex
+      ? {
+          index: false,
+          follow: true,
+        }
+      : {
+          index: true,
+          follow: true,
+        },
     alternates: {
       canonical: page.canonicalUrl
     },

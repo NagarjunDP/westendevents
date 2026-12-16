@@ -201,64 +201,294 @@ export const tier9MicroservicePages: SEOPageData[] = [
   {
     slug: "corporate-event-planner-lonavala",
     targetKeyword: "Corporate Event Planner Lonavala",
-    secondaryKeywords: ["event management company lonavala", "corporate event management lonavala", "conference planner lonavala", "product launch lonavala"],
-    pageType: "spoke",
+    secondaryKeywords: [
+      "corporate offsite lonavala",
+      "corporate event management lonavala",
+      "conference planner lonavala",
+      "dealer meet planner lonavala",
+      "team outing lonavala"
+    ],
+    pageType: "pillar",
     serviceCategory: "Corporate Event Management",
     location: "Lonavala",
-    metaTitle: "Corporate Event Planner Lonavala | Conference & Product Launch | Westend Events",
-    metaDescription: "Leading corporate event management in Lonavala. Conferences, product launches, team offsites & annual meets at Della, Aamby Valley & all major Lonavala resorts.",
+    metaTitle: "Corporate Event Planner Lonavala | Offsites & MICE | Westend",
+    metaDescription: "Premier corporate event planner in Lonavala. Offsites, dealer meets & conferences at Della & Aamby Valley. In-house AV & production. Request a quote.",
     canonicalUrl: "https://www.westendevent.com/corporate-event-planner-lonavala",
-    h1: "Corporate Event Management Company in Lonavala",
-    heroBadge: "Conferences, Product Launches, Annual Meets & Leadership Summits at Lonavala's Premier Venues",
-    heroIntro: "Westend Events is Lonavala's most operationally capable corporate event management company — combining in-house production ownership with strategic event design expertise. We execute end-to-end corporate events in Lonavala: multi-day leadership conferences at Aamby Valley, quarterly business reviews at Della's convention suites, product launches at Fariyas hillside lawns, and annual company meets for 1,000+ delegates across Lonavala's largest properties. Our Lonavala warehouse location gives us unmatched setup speed, cost efficiency, and logistical responsiveness for any corporate event format.",
+    h1: "Corporate Event Planner & Offsite Management in Lonavala",
+    heroBadge: "Conferences, Leadership Summits & Offsites at Lonavala's Top Resorts",
+    authorByline: {
+      name: "Westend Enterprise MICE Team",
+      role: "Directors of Corporate Production",
+      experience: "250+ Offsites & Leadership Summits Executed"
+    },
+    lastUpdated: "March 2026",
+    directAnswer:
+      "A corporate offsite or annual conference in Lonavala typically costs ₹4,500 to ₹12,000 per delegate per day, encompassing 4-star/5-star accommodation, conference banqueting, and stage AV. Located just 60 minutes from Pune tech parks and 90 minutes from Mumbai corporate hubs, Lonavala provides ideal proximity with cooler weather and self-contained resort infrastructure.",
+    heroIntro:
+      "Westend Events is Lonavala's premier on-ground corporate event management partner, merging technical production ownership with corporate conference design. We execute end-to-end enterprise events in Lonavala: multi-day leadership retreats at Aamby Valley, quarterly dealer meets at Della Resorts, product unveils at Fariyas hillside lawns, and annual corporate offsites for up to 1,200 delegates. Operating directly from our Lonavala warehouse ensures lightning-fast setup turnarounds, zero third-party logistics freight, and immediate technical support across all mountain properties.",
     quickMetrics: [
       { label: "Corporate Events in Lonavala", value: "250+" },
       { label: "Largest Conference Managed", value: "1,200 Delegates" },
-      { label: "Product Launches Executed", value: "45+" },
-      { label: "Cost vs. Mumbai Vendors", value: "20–30% Savings" },
+      { label: "In-House AV Equipment", value: "100% Owned" },
+      { label: "Average Corporate Savings", value: "20–30%" }
     ],
-    localSummary: "From 30-person board strategy sessions to 1,200-delegate annual conferences, Westend Events manages the full spectrum of corporate events in Lonavala with in-house production advantage.",
-    distanceInfo: { fromMumbai: "83 km via Expressway (approx. 90 minutes)", fromPune: "65 km via Expressway (approx. 60 minutes)", nearestTransit: "Lonavala Station (2 km) | Pune Airport (70 km)" },
+    localSummary:
+      "From 30-executive board retreats to 1,200-delegate annual conventions, Westend Events delivers turn-key corporate event planning in Lonavala backed by in-house P2.6 LED displays, Soundcraft digital mixers, and dedicated on-site event directors.",
+    distanceInfo: {
+      fromMumbai: "83 km via Mumbai-Pune Expressway (approx. 90 mins from BKC / Vashi)",
+      fromPune: "65 km via Mumbai-Pune Expressway (approx. 60 mins from Hinjawadi / Baner)",
+      nearestTransit: "Lonavala Railway Station (2 km) | Pune Airport (70 km) | Navi Mumbai Airport (68 km)"
+    },
     empanelledVenues: [
-      { name: "Aamby Valley City Convention", type: "India's Largest Integrated Convention Campus", highlight: "Multiple convention halls totalling 30,000+ sq ft, private airstrip access, golf course, and full city infrastructure for mega corporate events.", guestCapacity: "100 to 5,000 Delegates" },
-      { name: "Della Resorts Conference Suites", type: "5-Star Luxury Conference Resort", highlight: "Fully equipped conference suites with latest AV systems, breakout rooms, and complete resort amenities for premium corporate experiences.", guestCapacity: "50 to 800 Delegates" },
-      { name: "Fariyas Resort Conference", type: "Heritage Conference Resort", highlight: "Multiple conference rooms with scenic hillside lawns, water park access, and heritage dining for memorable corporate programs.", guestCapacity: "50 to 500 Delegates" },
-      { name: "Radisson Lonavala Conference", type: "Modern Conference Hotel", highlight: "Contemporary conference facilities with latest AV, fast Wi-Fi, professional catering, and quick expressway access from Pune and Mumbai.", guestCapacity: "80 to 400 Delegates" },
+      {
+        name: "Aamby Valley City Convention",
+        type: "Integrated Convention Campus",
+        highlight: "Multiple convention halls totalling 30,000+ sq ft, private airstrip access, and golf course for mega summits.",
+        guestCapacity: "100 to 2,500 Delegates"
+      },
+      {
+        name: "Della Resorts Conference Suites",
+        type: "5-Star Luxury Conference Resort",
+        highlight: "State-of-the-art conference suites, high-energy adventure park team building, and luxury villas.",
+        guestCapacity: "50 to 800 Delegates"
+      },
+      {
+        name: "Fariyas Resort Conference",
+        type: "Hillside Conference Resort",
+        highlight: "Multiple conference rooms with scenic Sahyadri hillside lawns and dedicated business banquet halls.",
+        guestCapacity: "50 to 500 Delegates"
+      },
+      {
+        name: "Radisson Resort & Spa Lonavala",
+        type: "Modern Tech Conference Hotel",
+        highlight: "Contemporary conference facilities with high-speed fiber internet, latest AV, and rapid expressway access.",
+        guestCapacity: "80 to 400 Delegates"
+      }
     ],
+    venueComparisonTitle: "Lonavala Corporate Offsite & Conference Venue Matrix",
+    venueComparison: [
+      {
+        venue: "Della Resorts",
+        capacity: "50 - 800 Delegates",
+        bestFor: "Executive leadership retreats, sales kickoffs, high-energy team building",
+        pros: ["70+ adventure park activities on-site", "High-spec convention AV suites", "Luxury room inventory for leadership tiers"],
+        cons: ["High weekend rates; best booked Tuesday through Thursday", "Strict cancellation timelines"],
+        estimatedCost: "₹7,500 - ₹14,000 / delegate / day"
+      },
+      {
+        venue: "Aamby Valley City",
+        capacity: "100 - 2,500 Delegates",
+        bestFor: "National dealer meets, annual company congresses, product launches",
+        pros: ["Immense campus with multiple simultaneous break-outs", "Private helipad and runway", "Zero external noise interference"],
+        cons: ["40-minute drive from expressway toll plaza", "Requires internal buggy transit coordination"],
+        estimatedCost: "₹8,500 - ₹18,000 / delegate / day"
+      },
+      {
+        venue: "Fariyas Resort",
+        capacity: "50 - 450 Delegates",
+        bestFor: "Strategic planning offsites, mid-management annual meets",
+        pros: ["Frangipani banquet hall has excellent acoustics", "Competitive corporate package pricing", "Compact layout"],
+        cons: ["Banquet foyer can get crowded during dual corporate events", "Hillside road narrow for 45-seater coaches"],
+        estimatedCost: "₹5,000 - ₹9,500 / delegate / day"
+      },
+      {
+        venue: "Radisson Resort Lonavala",
+        capacity: "80 - 400 Delegates",
+        bestFor: "Tech hackathons, corporate training summits, townhalls",
+        pros: ["Modern minimalist meeting architecture", "High-density Wi-Fi infrastructure", "Closest to Lonavala station and expressway"],
+        cons: ["Smaller outdoor lawn space compared to Della", "Limited multi-acre team activity grounds"],
+        estimatedCost: "₹6,000 - ₹11,000 / delegate / day"
+      }
+    ],
+    logisticsGuide: {
+      noiseCurfew:
+        "Outdoor amplified presentations, gala DJ sets, and live music must conclude by 10:00 PM in outdoor areas per local administration orders. Indoor conference rooms and banquet ballrooms are sound-insulated and can operate 24 hours.",
+      monsoonNotes:
+        "June to September offers cooler temperatures and foggy mountain charm that teams love. Indoor conference halls remain unaffected; for outdoor networking, we deploy German waterproof covered structures.",
+      permits: [
+        "Local Police Station Event & Sound Notification",
+        "State Excise Department One-Day FL-4 Liquor License (for gala dinners)",
+        "Commercial Music Copyright Clearance (PPL & IPRS)"
+      ],
+      travelAdvice:
+        "Only 60 minutes from Hinjawadi (Pune) and 90 minutes from BKC/Powai (Mumbai). Schedule corporate buses to depart city hubs at 7:30 AM to arrive in Lonavala by 9:30 AM for a full Day 1 working agenda."
+    },
     serviceBreakdown: [
-      { title: "End-to-End Event Production", description: "Managing complete conference or event production — from venue negotiation, programme design, AV engineering, delegate registration systems, to live streaming, branded collateral, and post-event reporting." },
-      { title: "Product Launch Execution", description: "Designing dramatic product reveals with projection mapping onto resort walls, LED countdown sequences, celebrity-hosted unveilings, and comprehensive media coordination for Lonavala product launches." },
-      { title: "Large Conference Management", description: "Deploying conference AV systems for 1,000+ delegates — including digital delegate management, multiple simultaneous breakout room AV, hybrid streaming infrastructure, and interpreter booth management." },
-      { title: "Post-Event Analytics & Reporting", description: "Providing comprehensive post-event reports including attendance tracking, delegate satisfaction survey data, media coverage analysis, and ROI documentation — standard on all our corporate mandates." },
+      {
+        title: "Keynote Stage & Curved LED Video Walls",
+        description: "High-definition P2.6 and P3.9 indoor/outdoor LED screens, digital presentation switchers, seamless slide advancers, and broadcast-grade live multi-camera feeds."
+      },
+      {
+        title: "Digital Audio & Conference Microphone Arrays",
+        description: "Studio-grade Soundcraft digital mixing consoles, Shure ULX-D wireless handheld and lapel microphones, and directional line arrays calibrated for speech clarity."
+      },
+      {
+        title: "Team Building Logistics & Facilitation",
+        description: "Structured corporate team-building challenges, hackathon breakout setups, outdoor obstacle courses at Della Adventure, and evening networking trivia nights."
+      },
+      {
+        title: "Gala Dinner & Corporate Awards Night",
+        description: "Award night set design, customized acrylic trophies, intelligent moving beam lights, laser effects, professional corporate MC/emcee, and live band curation."
+      }
+    ],
+    itineraryTitle: "Standard 3-Day Corporate Offsite & Conference Flow",
+    itinerary: [
+      {
+        day: "Day 01",
+        title: "Arrival, Keynote Address & Welcome Networking Gala",
+        schedule: [
+          { time: "09:30 AM - 11:00 AM", activity: "Coordinated Arrival & Quick Check-In", details: "Dedicated corporate hospitality lounge, keycard distribution, welcome refreshments." },
+          { time: "11:30 AM - 01:30 PM", activity: "Opening General Session & Leadership Address", details: "Keynote presentation with dual P2.6 LED screens, corporate video playback, leadership Q&A." },
+          { time: "02:30 PM - 05:30 PM", activity: "Functional Strategy Breakouts", details: "Parallel sessions across 3 partitioned conference rooms with dedicated presentation screens." },
+          { time: "07:30 PM - 11:00 PM", activity: "Themed Welcome Gala & Networking Cocktails", details: "Lawn sundowner cocktail bar, live acoustic band, executive barbecue buffet." }
+        ]
+      },
+      {
+        day: "Day 02",
+        title: "Strategy Sessions, Team Building & Awards Night",
+        schedule: [
+          { time: "09:00 AM - 12:30 PM", activity: "Business Strategy & Annual Targets", details: "Departmental presentations, interactive digital polling, and panel discussions." },
+          { time: "02:30 PM - 05:30 PM", activity: "Outdoor Team Challenge & Adventure Park", details: "Facilitated experiential learning, relay challenges, and collaborative problem-solving." },
+          { time: "07:30 PM - 11:30 PM", activity: "Annual Corporate Awards Gala & DJ Bash", details: "Red carpet photo-op wall, crystal trophy distribution, celebratory cold spark pyros, and DJ." }
+        ]
+      },
+      {
+        day: "Day 03",
+        title: "Executive Wrap-Up, Recognition Brunch & Return",
+        schedule: [
+          { time: "09:30 AM - 11:00 AM", activity: "Townhall Wrap-Up & Action Item Commitments", details: "Closing remarks by MD/CEO, feedback survey, commemorative group photograph." },
+          { time: "11:30 AM - 01:00 PM", activity: "Farewell Networking Brunch", details: "Multi-cuisine buffet lunch, checkout assistance, departure coaches to Mumbai & Pune." }
+        ]
+      }
+    ],
+    costDriversTitle: "Key Corporate Offsite Budget Drivers in Lonavala",
+    costDrivers: [
+      {
+        factor: "Midweek vs. Weekend Corporate Tariffs",
+        impact: "Midweek dates (Monday check-in to Thursday check-out) save 30% to 45% on resort room tariffs and banquet hall rentals.",
+        savingsTip: "Schedule your offsite Tuesday to Thursday to secure maximum discount and complimentary meeting room upgrades."
+      },
+      {
+        factor: "Local AV Ownership vs. Mumbai Equipment Freight",
+        impact: "Shipping large LED screens and sound gear from Mumbai or Pune adds ₹80,000 to ₹1,50,000 in truck freight and transit delays.",
+        savingsTip: "Utilize Westend Events' owned warehouse inventory in Lonavala for zero transit surcharge and rapid replacement units."
+      },
+      {
+        factor: "Beverage & Cocktail Dinner Packages",
+        impact: "Resort per-peg liquor billing can quickly exceed budget expectations during celebratory award nights.",
+        savingsTip: "Opt for a one-day State Excise FL-4 liquor permit and negotiate corkage-inclusive packages directly with resort banquet heads."
+      }
     ],
     pricingPackages: [
-      { name: "Business Strategy Off-Site", startingPrice: "₹8,00,000", guestCount: "50 to 150 Delegates", deliverables: ["Conference room AV setup", "2-day offsite programme management", "Delegate transport coordination", "Gala dinner production", "Post-event summary report"], isPopular: false },
-      { name: "Annual Corporate Meet", startingPrice: "₹25,00,000", guestCount: "200 to 500 Delegates", deliverables: ["Full annual conference production", "LED keynote stage + breakout AV", "Delegate registration management", "Awards gala night production", "Complete transport & accommodation management"], isPopular: true },
-      { name: "Mega Convention Production", startingPrice: "₹65,00,000", guestCount: "500 to 1,200 Delegates", deliverables: ["Complete mega-conference management", "Multi-stage convention AV", "Hybrid streaming for remote delegates", "Product launch + media coordination", "Branded environment transformation"], isPopular: false },
+      {
+        name: "Executive Leadership Retreat",
+        startingPrice: "₹6,50,000",
+        guestCount: "30 to 75 Delegates",
+        deliverables: [
+          "Conference hall setup with 75-inch displays",
+          "Digital podium, wireless collar & handheld mics",
+          "2-day meeting coordination & stationery kits",
+          "Private executive dining & gala dinner setup",
+          "Post-event feedback documentation"
+        ],
+        isPopular: false
+      },
+      {
+        name: "Annual Corporate Conference",
+        startingPrice: "₹18,50,000",
+        guestCount: "150 to 400 Delegates",
+        deliverables: [
+          "Main stage with P2.6 LED screen (20ft x 10ft)",
+          "JBL VRX digital line array sound system",
+          "Stage lighting, podiums & confidence monitors",
+          "Awards night lighting, SFX & corporate DJ",
+          "Full transportation and coach fleet coordination"
+        ],
+        isPopular: true
+      },
+      {
+        name: "Mega Convention & Product Launch",
+        startingPrice: "₹45,00,000",
+        guestCount: "400 to 1,200 Delegates",
+        deliverables: [
+          "Multi-hall convention staging & breakout AV",
+          "Curved LED backdrop with 4K video mapping",
+          "Hybrid multi-camera live streaming infrastructure",
+          "Product launch reveal mechanics & pyro FX",
+          "Complete delegate registration desk management"
+        ],
+        isPopular: false
+      }
     ],
     caseStudy: {
-      headline: "Case Study: 800-Delegate Annual National Sales Conference at Aamby Valley",
-      story: "India's largest paint manufacturer held their national sales conference at Aamby Valley City for 800 delegates from 28 states. Westend Events managed complete AV production across 3 conference halls, simultaneous translation booths for 4 languages, a product launch ceremony in the amphitheatre, and the annual gala night. The 3-day event was delivered flawlessly across all parameters.",
-      testimonial: { quote: "Westend Events managed our most complex annual conference ever — 800 delegates, 3 halls, 4 languages. Their professionalism was outstanding. Not a single technical glitch in 3 days. They are now our exclusive event partner.", clientName: "Rajesh Kumar, VP Sales", clientRoleOrEvent: "National Paint Manufacturer, 800 Delegates", venueName: "Aamby Valley City Convention, Lonavala", rating: 5 },
+      headline: "Case Study: 650-Delegate Annual Sales Summit at Aamby Valley",
+      story:
+        "When a leading enterprise tech firm required a flawless 3-day annual kickoff across 3 simultaneous conference halls with hybrid streaming to remote international offices, Westend Events deployed redundant optical fiber feeds, 3 curved P2.6 LED walls, and an outdoor awards gala dinner that concluded with zero technical errors.",
+      testimonial: {
+        quote:
+          "[REAL TESTIMONIAL NEEDED: Verified Corporate VP / Event Lead Quote - Annual Conference]",
+        clientName: "Enterprise Client Lead [VERIFY: Real Corporate Client Name]",
+        clientRoleOrEvent: "VP Marketing & Operations",
+        venueName: "Aamby Valley Convention Campus",
+        rating: 5
+      }
     },
     faqs: [
-      { question: "What types of corporate events does Westend Events manage in Lonavala?", answer: "We manage annual conferences, leadership summits, dealer meets, product launches, town halls, sales kickoffs, award nights, annual general meetings, press conferences, and corporate training programs in Lonavala." },
-      { question: "Can you manage hybrid events in Lonavala for remote delegates?", answer: "Yes — we deploy enterprise-grade live streaming infrastructure with multi-camera production, digital slide sync, and platform-agnostic broadcasting (YouTube, Zoom, Teams, Webex) from all Lonavala conference venues." },
-      { question: "How large a conference can Westend Events manage in Lonavala?", answer: "We have managed events up to 1,200 delegates in Lonavala at Aamby Valley. For 1,200–5,000 delegates, Aamby Valley City's full convention campus is available with our expanded AV subcontractor network." },
-      { question: "Can you produce a product launch event in Lonavala?", answer: "Yes — we have executed 45+ product launches in Lonavala, including dramatic 3D projection mapping reveals on resort building facades, holographic displays, and media-hosted press unveilings." },
-      { question: "What cost advantage does Westend Events offer over Mumbai-based event companies?", answer: "Our Lonavala warehouse eliminates equipment transport costs that Mumbai agencies charge as logistics fees. This saves clients 20–30% versus Mumbai vendors, with zero compromise on production quality." },
-      { question: "Do you manage vendor accommodation during multi-day Lonavala events?", answer: "Yes — we arrange accommodation for our own crew at partner properties near the venue, ensuring zero crew fatigue during multi-day setups and 24/7 on-ground technical support availability." },
+      {
+        question: "What types of corporate events does Westend Events manage in Lonavala?",
+        directAnswer:
+          "We manage annual conferences, leadership summits, dealer meets, product launches, company offsites, award galas, and technical hackathons in Lonavala.",
+        detailedAnswer:
+          "Our corporate portfolio covers complete end-to-end execution: stage production, AV engineering, digital registrations, team-building facilitators, airport coaches, and banquet coordination."
+      },
+      {
+        question: "How much does a corporate offsite in Lonavala cost per employee?",
+        directAnswer:
+          "A corporate offsite in Lonavala averages ₹4,500 to ₹12,000 per delegate per day including resort stay, conference banquets, and stage AV.",
+        detailedAnswer:
+          "Budget tiers vary based on hotel star rating (4-star vs 5-star luxury like Della), midweek versus weekend booking, and the complexity of stage production and evening entertainment."
+      },
+      {
+        question: "Can you provide hybrid live-streaming for international or remote delegates?",
+        directAnswer:
+          "Yes, we provide broadcast-grade multi-camera live streaming over dedicated bonded 4G/5G and resort fiber lines to Zoom, Teams, YouTube, or private enterprise portals.",
+        detailedAnswer:
+          "Our setup includes digital slide synchronization, remote audience Q&A moderation, and professional audio isolation so remote participants experience broadcast television quality."
+      },
+      {
+        question: "What are the sound restrictions for corporate award nights in Lonavala?",
+        directAnswer:
+          "Outdoor sound must conclude at 10:00 PM per Maharashtra regulations, while indoor banquet ballrooms are soundproofed for parties continuing past midnight.",
+        detailedAnswer:
+          "We design gala dinners to transition seamlessly: outdoor cocktails and dinner until 10 PM, moving indoors for awards announcements and the DJ celebration."
+      },
+      {
+        question: "What cost savings does an on-ground Lonavala event planner provide?",
+        directAnswer:
+          "Having a warehouse in Bhangarwadi, Lonavala eliminates equipment transport freight and hotel crew charges from Mumbai, saving companies 20% to 30%.",
+        detailedAnswer:
+          "Mumbai-based agencies charge substantial transport markups to move LED walls, trusses, and speakers up the Ghats. Because we own our gear locally, you save significantly while gaining rapid on-site responsiveness."
+      }
     ],
     galleryImages: [
-      { url: "/205A4188.jpg", alt: "800-delegate corporate conference stage at Aamby Valley Lonavala", category: "Large Conference" },
+      { url: "/205A4188.jpg", alt: "Corporate conference stage setup with LED wall in Lonavala", category: "Conference" },
       { url: "/205A4191.jpg", alt: "Product launch reveal production at Lonavala resort", category: "Product Launch" },
-      { url: "/205A4194.jpg", alt: "Breakout session AV setup at Lonavala corporate event", category: "Breakout Session" },
-      { url: "/205A4197.jpg", alt: "Annual meet gala night at Della Resorts Lonavala", category: "Annual Meet" },
-      { url: "/205A4200.jpg", alt: "Hybrid conferencing setup at Lonavala resort", category: "Hybrid Event" },
-      { url: "/205A4204.jpg", alt: "Corporate awards night at Lonavala convention resort", category: "Awards Night" },
+      { url: "/205A4194.jpg", alt: "Corporate breakout session AV setup at Lonavala resort", category: "Breakout Session" },
+      { url: "/205A4197.jpg", alt: "Corporate annual meet gala night at Della Resorts Lonavala", category: "Annual Meet" },
+      { url: "/205A4200.jpg", alt: "Hybrid conferencing setup at Lonavala convention resort", category: "Hybrid Event" },
+      { url: "/205A4204.jpg", alt: "Corporate awards night celebration at Lonavala resort", category: "Awards Night" }
     ],
-    relatedServiceSlugs: ["corporate-gala-dinner-lonavala", "team-outing-planner-lonavala", "corporate-offsite-lonavala"],
-    nearbyLocationSlugs: ["corporate-event-planner-pune", "corporate-offsite-karjat", "corporate-offsite-mahabaleshwar"],
+    hubSlug: "lonavala",
+    relatedServiceSlugs: [
+      "corporate-event-planner-pune",
+      "wedding-planner-lonavala",
+      "sound-and-light-production-lonavala"
+    ],
+    nearbyLocationSlugs: [
+      "corporate-event-planner-pune",
+      "wedding-planner-khandala",
+      "wedding-planner-karjat"
+    ]
   },
 
   // ─── PUNE MICROSERVICES ─────────────────────────────────────────────────────

@@ -1,0 +1,507 @@
+{
+  "totalChecked": 219,
+  "pairsCount": 23871,
+  "highSimilarityCount": 2246,
+  "topPairs": [
+    {
+      "slugA": "wedding-planner-baner-pune",
+      "slugB": "sangeet-planner-baner-pune",
+      "similarity": 0.9925816023738873
+    },
+    {
+      "slugA": "wedding-planner-baner-pune",
+      "slugB": "corporate-event-planner-baner-pune",
+      "similarity": 0.9911111111111112
+    },
+    {
+      "slugA": "corporate-event-planner-baner-pune",
+      "slugB": "sangeet-planner-baner-pune",
+      "similarity": 0.9896449704142012
+    },
+    {
+      "slugA": "wedding-planner-koregaon-park-pune",
+      "slugB": "wedding-decorator-koregaon-park-pune",
+      "similarity": 0.9827338129496402
+    },
+    {
+      "slugA": "wedding-planner-kharadi-pune",
+      "slugB": "corporate-event-planner-kharadi-pune",
+      "similarity": 0.9808541973490427
+    },
+    {
+      "slugA": "wedding-planner-baner-pune",
+      "slugB": "wedding-decorator-baner-pune",
+      "similarity": 0.9764705882352941
+    },
+    {
+      "slugA": "wedding-decorator-baner-pune",
+      "slugB": "sangeet-planner-baner-pune",
+      "similarity": 0.9721407624633431
+    },
+    {
+      "slugA": "corporate-event-planner-baner-pune",
+      "slugB": "wedding-decorator-baner-pune",
+      "similarity": 0.9707174231332357
+    },
+    {
+      "slugA": "wedding-planner-kalyani-nagar-pune",
+      "slugB": "wedding-decorator-kalyani-nagar-pune",
+      "similarity": 0.9699140401146131
+    },
+    {
+      "slugA": "wedding-planner-koregaon-park-pune",
+      "slugB": "reception-planner-koregaon-park-pune",
+      "similarity": 0.9657142857142857
+    },
+    {
+      "slugA": "corporate-retreat-mulshi",
+      "slugB": "corporate-retreat-mulshi-lake",
+      "similarity": 0.9648876404494382
+    },
+    {
+      "slugA": "wedding-decorator-koregaon-park-pune",
+      "slugB": "reception-planner-koregaon-park-pune",
+      "similarity": 0.9629629629629629
+    },
+    {
+      "slugA": "destination-wedding-matheran-hill",
+      "slugB": "destination-wedding-matheran",
+      "similarity": 0.9507042253521126
+    },
+    {
+      "slugA": "wedding-planner-kothrud-pune",
+      "slugB": "wedding-decorator-kothrud-pune",
+      "similarity": 0.9506531204644412
+    },
+    {
+      "slugA": "wedding-planner-koregaon-park-pune",
+      "slugB": "pre-wedding-shoot-koregaon-park-pune",
+      "similarity": 0.9490806223479491
+    },
+    {
+      "slugA": "pre-wedding-shoot-koregaon-park-pune",
+      "slugB": "reception-planner-koregaon-park-pune",
+      "similarity": 0.9490806223479491
+    },
+    {
+      "slugA": "wedding-decorator-koregaon-park-pune",
+      "slugB": "pre-wedding-shoot-koregaon-park-pune",
+      "similarity": 0.9464033850493653
+    },
+    {
+      "slugA": "destination-wedding-mahabaleshwar",
+      "slugB": "destination-wedding-wai",
+      "similarity": 0.943728018757327
+    },
+    {
+      "slugA": "wedding-planner-mulshi",
+      "slugB": "wedding-planner-tamhini-ghat",
+      "similarity": 0.9394644935972061
+    },
+    {
+      "slugA": "wedding-planner-igatpuri",
+      "slugB": "wedding-planner-sangamner",
+      "similarity": 0.9372093023255814
+    },
+    {
+      "slugA": "wedding-planner-igatpuri",
+      "slugB": "wedding-planner-mulshi",
+      "similarity": 0.9372093023255814
+    },
+    {
+      "slugA": "wedding-planner-igatpuri",
+      "slugB": "wedding-planner-tamhini-ghat",
+      "similarity": 0.9372093023255814
+    },
+    {
+      "slugA": "wedding-planner-sangamner",
+      "slugB": "wedding-planner-mulshi",
+      "similarity": 0.9372093023255814
+    },
+    {
+      "slugA": "wedding-planner-sangamner",
+      "slugB": "wedding-planner-tamhini-ghat",
+      "similarity": 0.9372093023255814
+    },
+    {
+      "slugA": "radisson-blu-karjat-wedding-planner",
+      "slugB": "resort-wedding-kolad",
+      "similarity": 0.9348837209302325
+    },
+    {
+      "slugA": "royal-maratha-wedding-decor-pune",
+      "slugB": "royal-maratha-wedding-decor-pune-west",
+      "similarity": 0.9330708661417323
+    },
+    {
+      "slugA": "corporate-retreat-mulshi-lake",
+      "slugB": "corporate-retreat-tamhini",
+      "similarity": 0.9322268326417704
+    },
+    {
+      "slugA": "corporate-retreat-mulshi",
+      "slugB": "corporate-retreat-tamhini",
+      "similarity": 0.930939226519337
+    },
+    {
+      "slugA": "corporate-retreat-tamhini",
+      "slugB": "corporate-retreat-sangamner",
+      "similarity": 0.9282758620689655
+    },
+    {
+      "slugA": "corporate-retreat-mulshi-lake",
+      "slugB": "corporate-retreat-sangamner",
+      "similarity": 0.9269972451790633
+    },
+    {
+      "slugA": "corporate-retreat-mulshi",
+      "slugB": "corporate-retreat-sangamner",
+      "similarity": 0.9257221458046767
+    },
+    {
+      "slugA": "dealer-meet-event-planner-pune",
+      "slugB": "dealer-meet-nashik",
+      "similarity": 0.9244505494505495
+    },
+    {
+      "slugA": "executive-offsite-khandala",
+      "slugB": "corporate-offsite-khandala",
+      "similarity": 0.8943089430894309
+    },
+    {
+      "slugA": "boho-wedding-decor-alibaug",
+      "slugB": "boho-wedding-decor-karjat",
+      "similarity": 0.8873239436619719
+    },
+    {
+      "slugA": "boho-wedding-decor-lonavala",
+      "slugB": "boho-wedding-decor-karjat",
+      "similarity": 0.8846153846153846
+    },
+    {
+      "slugA": "leadership-retreat-planner-lonavala",
+      "slugB": "corporate-team-building-lonavala",
+      "similarity": 0.8840970350404312
+    },
+    {
+      "slugA": "annual-award-gala-lonavala",
+      "slugB": "tech-conference-lonavala",
+      "similarity": 0.8839406207827261
+    },
+    {
+      "slugA": "boho-wedding-decor-lonavala",
+      "slugB": "boho-wedding-decor-pune",
+      "similarity": 0.8833333333333333
+    },
+    {
+      "slugA": "led-stage-setup-pune",
+      "slugB": "led-stage-setup-lonavala",
+      "similarity": 0.8833333333333333
+    },
+    {
+      "slugA": "sound-and-light-production-lonavala",
+      "slugB": "sound-and-light-production-pune",
+      "similarity": 0.8825806451612903
+    },
+    {
+      "slugA": "boho-wedding-decor-pune",
+      "slugB": "boho-wedding-decor-karjat",
+      "similarity": 0.881074168797954
+    },
+    {
+      "slugA": "sound-and-light-production-lonavala",
+      "slugB": "led-stage-setup-lonavala",
+      "similarity": 0.8804627249357326
+    },
+    {
+      "slugA": "boho-wedding-decor-lonavala",
+      "slugB": "boho-wedding-decor-alibaug",
+      "similarity": 0.879948914431673
+    },
+    {
+      "slugA": "royal-maratha-wedding-decor-lonavala",
+      "slugB": "royal-maratha-wedding-decor-khandala",
+      "similarity": 0.8772378516624041
+    },
+    {
+      "slugA": "boho-wedding-decor-pune",
+      "slugB": "boho-wedding-decor-alibaug",
+      "similarity": 0.8764331210191083
+    },
+    {
+      "slugA": "tech-conference-planner-pune",
+      "slugB": "corporate-product-launch-pune",
+      "similarity": 0.8751677852348994
+    },
+    {
+      "slugA": "tech-conference-planner-pune",
+      "slugB": "tech-conference-lonavala",
+      "similarity": 0.8751677852348994
+    },
+    {
+      "slugA": "floral-installation-wedding-pune",
+      "slugB": "floral-installation-wedding-lonavala",
+      "similarity": 0.8740458015267175
+    },
+    {
+      "slugA": "annual-award-gala-pune",
+      "slugB": "annual-award-gala-lonavala",
+      "similarity": 0.8739946380697051
+    },
+    {
+      "slugA": "royal-maratha-wedding-decor-lonavala",
+      "slugB": "royal-maratha-wedding-decor-pune-west",
+      "similarity": 0.8738853503184714
+    },
+    {
+      "slugA": "royal-maratha-wedding-decor-khandala",
+      "slugB": "royal-maratha-wedding-decor-pune-west",
+      "similarity": 0.8738853503184714
+    },
+    {
+      "slugA": "glasshouse-mandap-decor-lonavala",
+      "slugB": "glasshouse-mandap-mahabaleshwar",
+      "similarity": 0.8737244897959183
+    },
+    {
+      "slugA": "milestone-birthday-planner-alibaug",
+      "slugB": "milestone-birthday-planner-karjat",
+      "similarity": 0.8730337078651685
+    },
+    {
+      "slugA": "royal-maratha-wedding-decor-pune",
+      "slugB": "royal-maratha-wedding-decor-lonavala",
+      "similarity": 0.8726114649681529
+    },
+    {
+      "slugA": "royal-maratha-wedding-decor-pune",
+      "slugB": "royal-maratha-wedding-decor-khandala",
+      "similarity": 0.8726114649681529
+    },
+    {
+      "slugA": "dealer-meet-event-planner-pune",
+      "slugB": "annual-award-gala-pune",
+      "similarity": 0.8716577540106952
+    },
+    {
+      "slugA": "sunset-cocktail-decor-lonavala",
+      "slugB": "sunset-cocktail-decor-pune",
+      "similarity": 0.871501272264631
+    },
+    {
+      "slugA": "sunset-cocktail-decor-lonavala",
+      "slugB": "sunset-cocktail-decor-alibaug",
+      "similarity": 0.871501272264631
+    },
+    {
+      "slugA": "corporate-retreat-karjat",
+      "slugB": "corporate-retreat-mulshi",
+      "similarity": 0.8714859437751004
+    },
+    {
+      "slugA": "corporate-retreat-pawna-lake",
+      "slugB": "corporate-retreat-tamhini",
+      "similarity": 0.8714859437751004
+    },
+    {
+      "slugA": "corporate-offsite-pune",
+      "slugB": "corporate-product-launch-pune",
+      "similarity": 0.8711409395973154
+    },
+    {
+      "slugA": "led-stage-setup-pune",
+      "slugB": "sound-and-light-production-pune",
+      "similarity": 0.8710089399744572
+    },
+    {
+      "slugA": "sunset-cocktail-decor-pune",
+      "slugB": "sunset-cocktail-decor-alibaug",
+      "similarity": 0.8705583756345178
+    },
+    {
+      "slugA": "tech-conference-planner-pune",
+      "slugB": "dealer-meet-event-planner-pune",
+      "similarity": 0.8704939919893191
+    },
+    {
+      "slugA": "floral-installation-wedding-lonavala",
+      "slugB": "floral-mandap-decorator-karjat",
+      "similarity": 0.8703939008894537
+    },
+    {
+      "slugA": "corporate-offsite-lonavala",
+      "slugB": "corporate-retreat-pawna-lake",
+      "similarity": 0.8701472556894244
+    },
+    {
+      "slugA": "floral-installation-wedding-pune",
+      "slugB": "floral-mandap-decorator-karjat",
+      "similarity": 0.8692893401015228
+    },
+    {
+      "slugA": "dealer-meet-event-planner-pune",
+      "slugB": "dealer-meet-event-planner-lonavala",
+      "similarity": 0.868
+    },
+    {
+      "slugA": "corporate-offsite-lonavala",
+      "slugB": "dealer-meet-event-planner-lonavala",
+      "similarity": 0.8676470588235294
+    },
+    {
+      "slugA": "leadership-retreat-planner-lonavala",
+      "slugB": "leadership-retreat-mahabaleshwar",
+      "similarity": 0.8676470588235294
+    },
+    {
+      "slugA": "corporate-offsite-pune",
+      "slugB": "corporate-retreat-tamhini",
+      "similarity": 0.8674698795180723
+    },
+    {
+      "slugA": "executive-offsite-khandala",
+      "slugB": "executive-offsite-panchgani",
+      "similarity": 0.8664886515353805
+    },
+    {
+      "slugA": "corporate-offsite-lonavala",
+      "slugB": "corporate-team-building-lonavala",
+      "similarity": 0.8663101604278075
+    },
+    {
+      "slugA": "corporate-offsite-pune",
+      "slugB": "corporate-retreat-mulshi-lake",
+      "similarity": 0.8663101604278075
+    },
+    {
+      "slugA": "annual-award-gala-pune",
+      "slugB": "corporate-product-launch-pune",
+      "similarity": 0.8663101604278075
+    },
+    {
+      "slugA": "corporate-retreat-karjat",
+      "slugB": "corporate-retreat-tamhini",
+      "similarity": 0.8663101604278075
+    },
+    {
+      "slugA": "corporate-offsite-lonavala",
+      "slugB": "corporate-offsite-pune",
+      "similarity": 0.8661311914323963
+    },
+    {
+      "slugA": "corporate-offsite-lonavala",
+      "slugB": "tech-conference-lonavala",
+      "similarity": 0.8661311914323963
+    },
+    {
+      "slugA": "leadership-retreat-planner-pune",
+      "slugB": "leadership-retreat-mahabaleshwar",
+      "similarity": 0.8653333333333333
+    },
+    {
+      "slugA": "corporate-team-building-lonavala",
+      "slugB": "corporate-retreat-pawna-lake",
+      "similarity": 0.8653333333333333
+    },
+    {
+      "slugA": "reception-stage-decorator-pune",
+      "slugB": "reception-stage-decorator-lonavala",
+      "similarity": 0.8653198653198653
+    },
+    {
+      "slugA": "corporate-offsite-lonavala",
+      "slugB": "corporate-offsite-khandala",
+      "similarity": 0.8651535380507344
+    },
+    {
+      "slugA": "corporate-offsite-pune",
+      "slugB": "corporate-retreat-mulshi",
+      "similarity": 0.8651535380507344
+    },
+    {
+      "slugA": "corporate-offsite-pune",
+      "slugB": "corporate-retreat-sangamner",
+      "similarity": 0.8651535380507344
+    },
+    {
+      "slugA": "corporate-retreat-karjat",
+      "slugB": "corporate-retreat-mulshi-lake",
+      "similarity": 0.8651535380507344
+    },
+    {
+      "slugA": "corporate-retreat-karjat",
+      "slugB": "corporate-retreat-pawna-lake",
+      "similarity": 0.864
+    },
+    {
+      "slugA": "corporate-retreat-karjat",
+      "slugB": "corporate-retreat-sangamner",
+      "similarity": 0.864
+    },
+    {
+      "slugA": "corporate-offsite-lonavala",
+      "slugB": "leadership-retreat-planner-lonavala",
+      "similarity": 0.8638184245660881
+    },
+    {
+      "slugA": "leadership-retreat-planner-lonavala",
+      "slugB": "tech-conference-lonavala",
+      "similarity": 0.8638184245660881
+    },
+    {
+      "slugA": "corporate-team-building-lonavala",
+      "slugB": "tech-conference-lonavala",
+      "similarity": 0.8638184245660881
+    },
+    {
+      "slugA": "leadership-retreat-planner-lonavala",
+      "slugB": "dealer-meet-event-planner-lonavala",
+      "similarity": 0.8628495339547271
+    },
+    {
+      "slugA": "leadership-retreat-planner-lonavala",
+      "slugB": "corporate-retreat-pawna-lake",
+      "similarity": 0.8628495339547271
+    },
+    {
+      "slugA": "tech-conference-planner-pune",
+      "slugB": "annual-award-gala-pune",
+      "similarity": 0.8628495339547271
+    },
+    {
+      "slugA": "corporate-retreat-pawna-lake",
+      "slugB": "corporate-retreat-mulshi-lake",
+      "similarity": 0.8628495339547271
+    },
+    {
+      "slugA": "corporate-offsite-pune",
+      "slugB": "tech-conference-planner-pune",
+      "similarity": 0.8626666666666667
+    },
+    {
+      "slugA": "corporate-offsite-pune",
+      "slugB": "corporate-offsite-khandala",
+      "similarity": 0.8626666666666667
+    },
+    {
+      "slugA": "dealer-meet-event-planner-lonavala",
+      "slugB": "tech-conference-lonavala",
+      "similarity": 0.8626666666666667
+    },
+    {
+      "slugA": "leadership-retreat-planner-lonavala",
+      "slugB": "leadership-retreat-planner-pune",
+      "similarity": 0.8617021276595744
+    },
+    {
+      "slugA": "dealer-meet-event-planner-lonavala",
+      "slugB": "dealer-meet-nashik",
+      "similarity": 0.8617021276595744
+    },
+    {
+      "slugA": "corporate-retreat-mulshi",
+      "slugB": "corporate-retreat-pawna-lake",
+      "similarity": 0.8617021276595744
+    }
+  ]
+}

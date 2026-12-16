@@ -1,0 +1,178 @@
+keyword,intent,city,proposed_url,nearest_existing_page,overlap_risk,est_difficulty,priority,decision,reason
+destination wedding cost lonavala,informational,Lonavala,/lonavala-wedding-cost,lonavala,low,medium,1,NEW PAGE,No page targets cost/budget informational intent for Lonavala; highest AEO value
+wedding cost lonavala per person,informational,Lonavala,/lonavala-wedding-cost,lonavala,low,medium,1,ADD AS SECTION,Add to /lonavala-wedding-cost as per-person breakdown section
+how much does a destination wedding cost in lonavala,informational,Lonavala,/lonavala-wedding-cost,lonavala,low,low,1,ADD AS SECTION,FAQ/AEO answer block on the new cost page
+lonavala wedding package price,transactional,Lonavala,/wedding-planner-lonavala,wedding-planner-lonavala,med,high,1,ADD AS SECTION,Pricing table section on the existing pillar page
+lonavala wedding all inclusive package,transactional,Lonavala,/lonavala-wedding-cost,lonavala,low,medium,1,ADD AS SECTION,Package table on new cost page
+destination wedding venues near mumbai,commercial,Mumbai,/wedding-venues-near-mumbai,lonavala,low,high,1,NEW PAGE,No hub page for Mumbai-origin wedding searches; major gap
+best destination wedding near mumbai,commercial,Mumbai,/wedding-venues-near-mumbai,lonavala,low,high,1,ADD AS SECTION,Section of new wedding-venues-near-mumbai hub
+wedding venues near mumbai under 50 lakhs,commercial,Mumbai,/wedding-venues-near-mumbai,lonavala,low,medium,1,ADD AS SECTION,Budget section of the Mumbai hub
+best destination wedding resort near mumbai,commercial,Mumbai,/wedding-venues-near-mumbai,lonavala,low,high,1,ADD AS SECTION,Resort comparison table on Mumbai hub
+wedding planner near me mumbai,transactional,Mumbai,/wedding-venues-near-mumbai,lonavala,low,high,1,ADD AS SECTION,Near-me intent satisfied by Mumbai hub with location signals
+corporate offsite near mumbai,commercial,Mumbai,/corporate-offsite-near-mumbai,corporate-event-planner-lonavala,low,high,1,NEW PAGE,No page covers B2B Mumbai-origin corporate offsite searches; major B2B gap
+best corporate offsite near mumbai,commercial,Mumbai,/corporate-offsite-near-mumbai,corporate-event-planner-lonavala,low,high,1,ADD AS SECTION,Section of new corporate-offsite-near-mumbai hub
+team outing near mumbai,commercial,Mumbai,/corporate-offsite-near-mumbai,team-outing-planner-lonavala,low,medium,1,ADD AS SECTION,Team outing from Mumbai perspective on new hub
+corporate retreat near mumbai,commercial,Mumbai,/corporate-offsite-near-mumbai,corporate-offsite-lonavala,low,high,1,ADD AS SECTION,Same hub as corporate offsite
+weekend corporate outing from mumbai,commercial,Mumbai,/corporate-offsite-near-mumbai,corporate-offsite-lonavala,low,medium,1,ADD AS SECTION,Weekend focus section on the new hub
+best time for wedding in lonavala,informational,Lonavala,/lonavala-wedding-planning-guide,lonavala,low,low,1,NEW PAGE (GUIDE),Critical AEO page answering seasonal question; part of /guides section
+monsoon wedding lonavala,commercial,Lonavala,/lonavala-wedding-planning-guide,monsoon-wedding-khandala,med,medium,1,ADD AS SECTION,Monsoon guide section on the planning guide page
+lonavala wedding season guide,informational,Lonavala,/lonavala-wedding-planning-guide,lonavala,low,low,1,ADD AS SECTION,Same planning guide page
+november december wedding lonavala weather,informational,Lonavala,/lonavala-wedding-planning-guide,lonavala,low,low,2,ADD AS SECTION,Month-specific guidance as section of guide
+delta resorts lonavala wedding cost,commercial,Lonavala,/della-resorts-wedding-lonavala,della-resorts-wedding-planner,low,medium,1,ADD AS SECTION,Cost table section to be added to existing Della page (rewrite)
+della resorts wedding booking,transactional,Lonavala,/della-resorts-wedding-lonavala,della-resorts-wedding-planner,low,medium,1,ADD AS SECTION,Booking CTA section on Della page
+fariyas lonavala wedding cost,commercial,Lonavala,/fariyas-resort-wedding-lonavala,fariyas-resort-wedding-lonavala,low,low,1,ADD AS SECTION,Cost section to be added to Fariyas page (rewrite)
+aamby valley wedding packages,commercial,Lonavala,/aamby-valley-wedding-planner,aamby-valley-wedding-planner,low,low,1,ADD AS SECTION,Package section to be added to Aamby Valley page (rewrite)
+jw marriott pune wedding cost,commercial,Pune,/jw-marriott-pune-wedding-planner,jw-marriott-pune-wedding-planner,low,low,1,ADD AS SECTION,Cost table to be added to Marriott page (rewrite)
+ritz carlton pune wedding,commercial,Pune,/ritz-carlton-pune-wedding-planner,ritz-carlton-pune-wedding-planner,low,low,1,ADD AS SECTION,Cost section on Ritz page (rewrite)
+conrad pune wedding,commercial,Pune,/the-conrad-pune-wedding-planner,the-conrad-pune-wedding-planner,low,low,1,ADD AS SECTION,Content for Conrad page (rewrite)
+luxury wedding planner pune,commercial,Pune,/wedding-planner-pune,wedding-planner-pune,high,high,1,ADD AS SECTION,Merge luxury signal into main Pune pillar; no new page
+destination wedding planner pune,commercial,Pune,/wedding-planner-pune,destination-wedding-planner-pune,high,high,1,ADD AS SECTION,Redirect existing page here; consolidate
+wedding venues in lonavala,commercial,Lonavala,/lonavala,lonavala,med,high,1,ADD AS SECTION,Venue comparison table on Lonavala hub (this is the 32-impression 0-click keyword)
+top wedding venues lonavala,commercial,Lonavala,/lonavala,lonavala,med,high,1,ADD AS SECTION,Same venue table on hub
+best resort for wedding in lonavala,commercial,Lonavala,/lonavala,lonavala,med,high,1,ADD AS SECTION,Same hub section
+lonavala destination wedding planner,transactional,Lonavala,/wedding-planner-lonavala,wedding-planner-lonavala,high,high,1,ADD AS SECTION,Already on pillar page; rewrite to target this variation
+riverside wedding lonavala,commercial,Lonavala,/wedding-planner-lonavala,riverside-wedding-karjat,low,medium,2,ADD AS SECTION,River/lake wedding section on Lonavala pillar (note: the 473-impression 0-click keyword you mentioned)
+outdoor wedding venues lonavala,commercial,Lonavala,/lonavala,lonavala,med,medium,2,ADD AS SECTION,Outdoor venue table section on hub
+wedding in lonavala for 200 guests,commercial,Lonavala,/lonavala-wedding-cost,lonavala,low,medium,1,ADD AS SECTION,Capacity table on cost page
+wedding in lonavala for 500 guests,commercial,Lonavala,/lonavala-wedding-cost,lonavala,low,medium,1,ADD AS SECTION,Large guest count section on cost page
+destination wedding planner karjat,transactional,Karjat,/wedding-planner-karjat,destination-wedding-planner-karjat,high,medium,1,ADD AS SECTION,Redirect existing; consolidate into wedding-planner-karjat pillar
+karjat resort wedding,commercial,Karjat,/wedding-planner-karjat,resort-wedding-karjat,high,medium,1,ADD AS SECTION,Redirect existing page; add resort section to pillar
+farmhouse wedding near mumbai,commercial,Mumbai,/wedding-venues-near-mumbai,farmhouse-wedding-planner-karjat,med,medium,1,ADD AS SECTION,Section on Mumbai hub page
+karjat wedding cost,informational,Karjat,/lonavala-wedding-cost,wedding-planner-karjat,low,low,2,ADD AS SECTION,Add Karjat cost table on the central cost guide page
+riverside wedding event planner,commercial,Karjat,/riverside-wedding-karjat,riverside-wedding-karjat,low,medium,1,REWRITE EXISTING,This is the 473-impression 0-click keyword; page exists but needs full rewrite with real Ulhas River content
+riverbank wedding karjat,commercial,Karjat,/riverside-wedding-karjat,riverside-wedding-karjat,high,low,2,ADD AS SECTION,Section of riverside-wedding-karjat page
+mahabaleshwar wedding season,informational,Mahabaleshwar,/lonavala-wedding-planning-guide,wedding-planner-mahabaleshwar,low,low,2,ADD AS SECTION,Seasonal guidance on Mahabaleshwar page (rewrite) and planning guide
+strawberry festival wedding mahabaleshwar,informational,Mahabaleshwar,/wedding-planner-mahabaleshwar,wedding-planner-mahabaleshwar,low,low,3,ADD AS SECTION,Unique seasonal angle for Mahabaleshwar page
+mahabaleshwar wedding package for 200 guests,commercial,Mahabaleshwar,/lonavala-wedding-cost,wedding-planner-mahabaleshwar,low,medium,2,ADD AS SECTION,Capacity/cost section on cost guide
+alibaug villa wedding cost,informational,Alibaug,/lonavala-wedding-cost,wedding-planner-alibaug,low,low,2,ADD AS SECTION,Cost section for Alibaug on central cost guide
+beach wedding alibaug packages,commercial,Alibaug,/beach-wedding-planner-alibaug,beach-wedding-planner-alibaug,low,medium,2,ADD AS SECTION,Package table section on beach wedding page
+nashik vineyard wedding cost,informational,Nashik,/lonavala-wedding-cost,sula-vineyards-wedding-planner-nashik,low,low,2,ADD AS SECTION,Nashik/Sula cost section on cost guide
+sula vineyards wedding packages,commercial,Nashik,/sula-vineyards-wedding-planner-nashik,sula-vineyards-wedding-planner-nashik,low,low,1,ADD AS SECTION,Package table on existing Sula page (rewrite)
+nri wedding planner india,commercial,Lonavala,/destination-weddings-for-nris,destination-weddings-for-nris,low,high,1,ADD AS SECTION,Add India-specific cost/logistics content to existing static NRI page
+foreign couple wedding india,commercial,Lonavala,/destination-weddings-for-nris,destination-weddings-for-nris,low,medium,2,ADD AS SECTION,Same NRI page
+nri wedding packages india 2025,commercial,Lonavala,/destination-weddings-for-nris,destination-weddings-for-nris,low,medium,1,ADD AS SECTION,Year-specific pricing section on NRI page
+destination wedding for foreigners india,commercial,Lonavala,/destination-weddings-for-nris,destination-weddings-for-nris,low,medium,1,ADD AS SECTION,Foreigners guide section on NRI page
+indian wedding planner for international guests,commercial,Lonavala,/destination-weddings-for-nris,destination-weddings-for-nris,low,medium,2,ADD AS SECTION,Guest logistics section on NRI page
+corporate team outing lonavala,commercial,Lonavala,/team-outing-planner-lonavala,team-outing-planner-lonavala,high,high,1,REWRITE EXISTING,Page exists; rewrite with unique team activity options
+team outing lonavala packages,commercial,Lonavala,/team-outing-planner-lonavala,team-outing-planner-lonavala,high,medium,1,ADD AS SECTION,Package table on team outing page
+lonavala team outing places,informational,Lonavala,/team-outing-planner-lonavala,team-outing-planner-lonavala,high,low,2,ADD AS SECTION,Activity list on team outing page
+corporate offsite lonavala package,commercial,Lonavala,/corporate-event-planner-lonavala,corporate-offsite-lonavala,high,high,1,ADD AS SECTION,Package table on corporate events page (after merge)
+lonavala corporate offsite resorts,commercial,Lonavala,/corporate-event-planner-lonavala,corporate-events-lonavala,high,high,1,ADD AS SECTION,Venue section on corporate events page
+corporate event management companies pune,commercial,Pune,/corporate-event-planner-pune,corporate-event-planner-pune,high,high,1,ADD AS SECTION,Credibility section on Pune corporate page
+best corporate event planner pune,commercial,Pune,/corporate-event-planner-pune,corporate-event-planner-pune,high,high,1,REWRITE EXISTING,Page exists; needs genuine E-E-A-T content
+team building activities pune office,commercial,Pune,/team-building-events-pune,team-building-events-pune,high,medium,2,ADD AS SECTION,Activity list section on team building Pune page
+dealer meet event management lonavala,commercial,Lonavala,/dealer-meet-event-planner-lonavala,dealer-meet-event-planner-lonavala,high,low,2,REWRITE EXISTING,Niche B2B; page exists; needs real case study and AV specs
+dealer meet venue lonavala,commercial,Lonavala,/dealer-meet-event-planner-lonavala,dealer-meet-event-planner-lonavala,high,low,2,ADD AS SECTION,Venue section on dealer meet page
+product launch event management pune,commercial,Pune,/product-launch-event-planner-pune,product-launch-event-planner-pune,high,medium,1,REWRITE EXISTING,Page exists; needs real product launch portfolio and case study
+tech conference lonavala resort,commercial,Lonavala,/tech-conference-lonavala,tech-conference-lonavala,high,low,2,REWRITE EXISTING,Page exists; needs Lonavala IT belt angle and venue comparison
+it company conference lonavala,commercial,Lonavala,/tech-conference-lonavala,tech-conference-lonavala,high,low,2,ADD AS SECTION,IT company section on tech conference page
+sangeet planner lonavala,commercial,Lonavala,/sangeet-planner-lonavala,sangeet-planner-lonavala,high,medium,2,REWRITE EXISTING,Page exists; needs real Sangeet production specs (JBL VRX details) and Della/Fariyas examples
+sangeet decoration lonavala,commercial,Lonavala,/sangeet-planner-lonavala,sangeet-planner-lonavala,high,low,2,ADD AS SECTION,Decor section on sangeet page
+sangeet night decoration ideas lonavala,informational,Lonavala,/sangeet-planner-lonavala,sangeet-planner-lonavala,high,low,2,ADD AS SECTION,Inspiration section on sangeet page
+royal maratha wedding theme,commercial,Pune,/royal-maratha-wedding-decor-pune,royal-maratha-wedding-decor-pune,high,medium,2,REWRITE EXISTING,Page exists; needs real Maratha cultural wedding content distinct from Lonavala version
+maharashtrian wedding planner,commercial,Pune,/royal-maratha-wedding-decor-pune,royal-maratha-wedding-decor-pune,med,medium,2,ADD AS SECTION,Cultural wedding type section on Maratha page
+traditional maharashtrian wedding decor,commercial,Pune,/royal-maratha-wedding-decor-pune,royal-maratha-wedding-decor-pune,high,medium,2,ADD AS SECTION,Traditional vs modern comparison on Maratha page
+mandap decorator lonavala,commercial,Lonavala,/mandap-decorator-lonavala,mandap-decorator-lonavala,high,medium,2,REWRITE EXISTING,Page exists; rewrite with real mandap portfolio images
+wedding mandap decoration lonavala,commercial,Lonavala,/mandap-decorator-lonavala,mandap-decorator-lonavala,high,low,2,ADD AS SECTION,Gallery section on mandap page
+floral mandap lonavala,commercial,Lonavala,/mandap-decorator-lonavala,mandap-decorator-lonavala,high,low,2,ADD AS SECTION,Floral mandap specific section
+wedding photographer lonavala,commercial,Lonavala,/wedding-photographer-videographer-lonavala,wedding-photographer-videographer-lonavala,high,medium,2,REWRITE EXISTING,Page exists; needs actual photographer portfolio and pricing
+pre wedding shoot lonavala,commercial,Lonavala,/pre-wedding-shoot-lonavala,pre-wedding-shoot-lonavala,high,medium,2,REWRITE EXISTING,Page exists; add real location list and photographer info
+best pre wedding shoot locations near pune,informational,Pune,/pre-wedding-shoot-locations-pune,pre-wedding-shoot-locations-pune,high,low,2,REWRITE EXISTING,Page exists; needs real location names with photos and how-to guide
+jbl sound system rental lonavala,commercial,Lonavala,/sound-and-light-production-lonavala,sound-and-light-production-lonavala,high,low,2,ADD AS SECTION,Technical specs section on sound page
+outdoor sound system wedding lonavala,commercial,Lonavala,/sound-and-light-production-lonavala,sound-and-light-production-lonavala,high,low,2,ADD AS SECTION,Outdoor audio section on sound page
+led video wall rental lonavala,commercial,Lonavala,/sound-and-light-production-lonavala,led-stage-setup-lonavala,med,low,2,ADD AS SECTION,LED section on sound page (after merging led-stage pages)
+wedding planner lonavala cost,informational,Lonavala,/lonavala-wedding-cost,wedding-planner-lonavala,low,medium,1,ADD AS SECTION,Planner fee section on cost guide
+what does a wedding planner charge in lonavala,informational,Lonavala,/lonavala-wedding-cost,wedding-planner-lonavala,low,low,1,ADD AS SECTION,FAQ block on cost guide page
+lonavala wedding venue booking process,informational,Lonavala,/lonavala-wedding-planning-guide,lonavala,low,low,2,ADD AS SECTION,Booking timeline section on planning guide
+lonavala wedding noise rules,informational,Lonavala,/lonavala-wedding-planning-guide,lonavala,low,low,2,ADD AS SECTION,Permissions and noise rules section on guide
+mumbai pune expressway traffic wedding guests,informational,Lonavala,/lonavala-wedding-planning-guide,lonavala,low,low,2,ADD AS SECTION,Transport section on guide
+lonavala guest transport from mumbai,informational,Lonavala,/lonavala-wedding-planning-guide,lonavala,low,low,2,ADD AS SECTION,Transport logistics section on guide
+how to plan a destination wedding in india,informational,Lonavala,/lonavala-wedding-planning-guide,lonavala,low,medium,1,NEW PAGE (GUIDE),Broad informational guide targeting NRI and first-time destination wedding planners
+destination wedding planning checklist india,informational,Lonavala,/lonavala-wedding-planning-guide,lonavala,low,low,1,ADD AS SECTION,Checklist section on planning guide
+12 month wedding planning timeline india,informational,Lonavala,/lonavala-wedding-planning-guide,lonavala,low,low,2,ADD AS SECTION,Timeline table on planning guide
+corporate offsite planning checklist,informational,Lonavala,/corporate-offsite-near-mumbai,corporate-event-planner-lonavala,low,low,2,ADD AS SECTION,Checklist section on corporate hub
+permissions for wedding in lonavala,informational,Lonavala,/lonavala-wedding-planning-guide,lonavala,low,low,1,ADD AS SECTION,Legal/permissions section on planning guide
+noise permit lonavala wedding,informational,Lonavala,/lonavala-wedding-planning-guide,lonavala,low,low,2,ADD AS SECTION,Noise rules sub-section on guide
+wedding planner fees india,informational,Lonavala,/lonavala-wedding-cost,lonavala,low,medium,2,ADD AS SECTION,Planner fee structure section on cost guide
+destination wedding budget breakdown india,informational,Lonavala,/lonavala-wedding-cost,lonavala,low,medium,1,NEW PAGE (GUIDE),Comprehensive guide covering all cost components; major AEO target
+wedding budget india 50 lakhs,informational,Lonavala,/lonavala-wedding-cost,lonavala,low,medium,2,ADD AS SECTION,Budget tier section on cost guide
+wedding budget india 1 crore,informational,Lonavala,/lonavala-wedding-cost,lonavala,low,medium,2,ADD AS SECTION,Premium tier section on cost guide
+best wedding planner lonavala 2025,commercial,Lonavala,/wedding-planner-lonavala,wedding-planner-lonavala,high,high,1,ADD AS SECTION,Year signal and credibility section on pillar page
+top event management companies lonavala,commercial,Lonavala,/lonavala,lonavala,med,medium,1,ADD AS SECTION,Agency comparison section on lonavala hub
+event planner lonavala reviews,commercial,Lonavala,/wedding-planner-lonavala,wedding-planner-lonavala,high,low,1,ADD AS SECTION,Testimonials section on pillar page (needs real reviews)
+westend events lonavala,brand,Lonavala,/,lonavala,low,low,1,SKIP,Brand search; homepage handles this
+westend events reviews,brand,Lonavala,/testimonials,lonavala,low,low,1,SKIP,Brand + reviews; handled by /testimonials page
+wedding planner lonavala whatsapp,transactional,Lonavala,/wedding-planner-lonavala,wedding-planner-lonavala,high,low,1,ADD AS SECTION,WhatsApp CTA should be prominent above fold on pillar page
+call wedding planner lonavala,transactional,Lonavala,/wedding-planner-lonavala,wedding-planner-lonavala,high,low,1,ADD AS SECTION,Phone CTA section; already in layout but needs to be in content too
+lonavala resort for 100 guests wedding,commercial,Lonavala,/lonavala-wedding-cost,lonavala,low,medium,1,ADD AS SECTION,Capacity tier section on cost guide
+lonavala resort for 500 guests wedding,commercial,Lonavala,/lonavala-wedding-cost,lonavala,low,medium,2,ADD AS SECTION,Large guest section on cost guide
+indian wedding planner pune,commercial,Pune,/wedding-planner-pune,wedding-planner-pune,high,high,1,ADD AS SECTION,Consolidate into Pune pillar rewrite
+destination wedding from pune,commercial,Pune,/wedding-planner-pune,wedding-planner-pune,med,medium,2,ADD AS SECTION,Day-trip destination section on Pune pillar
+luxury hotel wedding pune,commercial,Pune,/wedding-planner-pune,wedding-planner-pune,low,high,1,ADD AS SECTION,Hotel wedding section on Pune pillar
+5 star wedding venue pune,commercial,Pune,/wedding-planner-pune,wedding-planner-pune,low,high,1,ADD AS SECTION,5-star venue comparison table on Pune pillar
+maratha chamber wedding pune,commercial,Pune,/wedding-planner-pune,wedding-planner-pune,low,low,2,ADD AS SECTION,Venue-specific content on Pune pillar
+pune wedding planner cost,informational,Pune,/lonavala-wedding-cost,wedding-planner-pune,low,medium,1,ADD AS SECTION,Pune-specific cost section on cost guide
+mehendi planner lonavala,commercial,Lonavala,/wedding-planner-lonavala,mehendi-decoration-lonavala,med,low,2,ADD AS SECTION,Mehendi section on wedding-planner-lonavala pillar page
+haldi planner lonavala,commercial,Lonavala,/wedding-planner-lonavala,haldi-decor-planner-lonavala,med,low,2,ADD AS SECTION,Haldi section on wedding-planner-lonavala pillar page
+wedding photography lonavala,commercial,Lonavala,/wedding-photographer-videographer-lonavala,wedding-photographer-videographer-lonavala,high,medium,2,REWRITE EXISTING,Page exists; needs real portfolio and price range
+pre wedding shoot packages lonavala,commercial,Lonavala,/pre-wedding-shoot-lonavala,pre-wedding-shoot-lonavala,high,low,2,ADD AS SECTION,Packages section on pre-wedding shoot page
+lonavala photoshoot locations list,informational,Lonavala,/pre-wedding-shoot-lonavala,pre-wedding-shoot-lonavala,high,low,2,ADD AS SECTION,Location list with descriptions
+boho wedding decor lonavala,commercial,Lonavala,/boho-wedding-decor-lonavala,boho-wedding-decor-lonavala,high,low,3,REWRITE EXISTING,Boho theme is a real search; rewrite with Pinterest-style content and real examples
+forest wedding lonavala,commercial,Lonavala,/boho-wedding-decor-lonavala,boho-wedding-decor-lonavala,med,low,3,ADD AS SECTION,Forest/nature wedding section on boho page
+budget wedding lonavala,commercial,Lonavala,/lonavala-wedding-cost,budget-wedding-planner-lonavala,low,medium,2,ADD AS SECTION,Budget section on cost guide; redirect budget-wedding-planner-lonavala there
+lonavala wedding guest accommodation,informational,Lonavala,/lonavala-wedding-planning-guide,lonavala,low,low,2,ADD AS SECTION,Hotel room block section on planning guide
+hotel room block lonavala wedding,informational,Lonavala,/lonavala-wedding-planning-guide,lonavala,low,low,2,ADD AS SECTION,Room blocking section on guide
+lonavala wedding vendors,commercial,Lonavala,/wedding-planner-lonavala,lonavala,low,low,2,ADD AS SECTION,Vendor section on pillar page
+catering for wedding lonavala,commercial,Lonavala,/lonavala-wedding-planning-guide,lonavala,low,medium,2,ADD AS SECTION,Catering section on planning guide
+flower decoration wedding lonavala,commercial,Lonavala,/mandap-decorator-lonavala,mandap-decorator-lonavala,high,low,2,ADD AS SECTION,Flower decor section on mandap page
+cold spark machine wedding lonavala,commercial,Lonavala,/sound-and-light-production-lonavala,wedding-planner-lonavala,low,low,2,ADD AS SECTION,SFX section on production page
+pyrotechnics wedding india,commercial,Lonavala,/sound-and-light-production-lonavala,wedding-planner-lonavala,low,medium,2,ADD AS SECTION,SFX section on production page
+fire works wedding lonavala,commercial,Lonavala,/sound-and-light-production-lonavala,wedding-planner-lonavala,low,low,2,ADD AS SECTION,Aerial fireworks section (with local regulations note)
+event management company lonavala,commercial,Lonavala,/lonavala,event-management-company-lonavala,high,high,1,ADD AS SECTION,Event management section on hub; redirect the spoke
+event management company pune,commercial,Pune,/pune,event-management-company-pune,high,high,1,ADD AS SECTION,Event management section on Pune hub
+wedding anniversary party lonavala resort,commercial,Lonavala,/milestone-birthday-planner-lonavala,anniversary-party-planner-lonavala,med,low,3,ADD AS SECTION,Anniversary section on milestone page
+birthday party at lonavala resort,commercial,Lonavala,/milestone-birthday-planner-lonavala,milestone-birthday-planner-lonavala,high,low,3,REWRITE EXISTING,Page exists; needs real resort party packages and pricing
+lonavala resort party for 50 people,commercial,Lonavala,/milestone-birthday-planner-lonavala,milestone-birthday-planner-lonavala,high,low,3,ADD AS SECTION,Capacity table on milestone page
+surprise birthday party planner pune,commercial,Pune,/milestone-birthday-planner-pune,milestone-birthday-planner-pune,high,low,3,REWRITE EXISTING,Page exists; needs real Pune venue options
+wedmegood lonavala,commercial,Lonavala,/wedding-planner-lonavala,lonavala,low,low,1,SKIP,Directory brand search; ensure WedMeGood profile is listed
+shaadisaga event planner lonavala,commercial,Lonavala,/wedding-planner-lonavala,lonavala,low,low,2,SKIP,Directory brand; handle via GBP/profile not new page
+how to reach lonavala from mumbai for wedding guests,informational,Lonavala,/lonavala-wedding-planning-guide,lonavala,low,low,2,ADD AS SECTION,Transport logistics section on guide
+bus from mumbai to lonavala for wedding,informational,Lonavala,/lonavala-wedding-planning-guide,lonavala,low,low,3,ADD AS SECTION,Bus/coach section on guide
+helicopter charter for wedding lonavala,commercial,Lonavala,/lonavala-wedding-planning-guide,lonavala,low,low,2,ADD AS SECTION,VIP helicopter entry section on guide
+sample 3 day wedding itinerary lonavala,informational,Lonavala,/lonavala-wedding-planning-guide,lonavala,low,low,1,ADD AS SECTION,Full 3-day itinerary table on guide (AEO target)
+marwari wedding planner lonavala,commercial,Lonavala,/lonavala-wedding-planning-guide,wedding-planner-lonavala,med,medium,2,ADD AS SECTION,Add cultural traditions & Marwari catering/mandap requirements to guide
+gujarati wedding in lonavala venues,commercial,Lonavala,/lonavala-wedding-planning-guide,wedding-planner-lonavala,med,medium,2,ADD AS SECTION,Add Gujarati wedding catering & Maharaj kitchen setup requirements to guide
+maharashtrian wedding planner pune,commercial,Pune,/wedding-planner-pune,wedding-planner-pune,high,medium,2,ADD AS SECTION,Add traditional Maharashtrian Lagna ceremony & Peshwai decor section to Pune pillar
+punjabi sangeet decorator lonavala,commercial,Lonavala,/sangeet-setup-lonavala,sangeet-setup-lonavala,high,low,2,ADD AS SECTION,Add high-energy Punjabi sangeet AV/DJ/trussing section to sangeet page
+sindhi wedding venues lonavala,commercial,Lonavala,/lonavala-wedding-planning-guide,wedding-planner-lonavala,med,low,2,ADD AS SECTION,Add Sindhi wedding traditions and venue recommendations to guide
+south indian wedding mandap decorator pune,commercial,Pune,/mandap-decorator-pune,mandap-decorator-pune,high,low,2,ADD AS SECTION,Add traditional South Indian banana leaf & temple floral mandap section
+destination wedding 2 hours from mumbai,commercial,Mumbai,/wedding-venues-near-mumbai,lonavala,low,medium,1,ADD AS SECTION,Distance/drive-time bucket on Mumbai hub
+resorts 2 hours from pune for wedding,commercial,Pune,/wedding-venues-near-pune,pune,low,medium,1,NEW PAGE,New Pune-origin venue hub covering Lonavala/Mulshi/Mahabaleshwar within 2-3 hours
+wedding venues on mumbai pune expressway,commercial,Lonavala,/wedding-venues-near-mumbai,lonavala,low,low,2,ADD AS SECTION,Expressway accessibility section on Mumbai hub
+corporate offsite 2 hours from mumbai,commercial,Mumbai,/corporate-offsite-near-mumbai,corporate-offsite-lonavala,low,medium,1,ADD AS SECTION,Travel time section on corporate hub
+wedding venues in lonavala for 500 guests,commercial,Lonavala,/lonavala-wedding-planning-guide,lonavala,low,low,2,ADD AS SECTION,Capacity matrix table on guide
+small intimate wedding venues lonavala 50 guests,commercial,Lonavala,/lonavala-wedding-planning-guide,luxury-villa-wedding-lonavala,med,low,2,ADD AS SECTION,Intimate villa & boutique lawn section on guide
+lonavala wedding venue 100 to 200 guests,commercial,Lonavala,/lonavala-wedding-planning-guide,lonavala,low,low,2,ADD AS SECTION,Mid-size banquet and resort capacity breakdown
+corporate retreat venues pune for 100 employees,commercial,Pune,/corporate-offsite-near-mumbai,corporate-offsite-pune,low,low,2,ADD AS SECTION,Capacity and breakout room requirements section
+annual dealer meet planner pune,commercial,Pune,/corporate-event-planner-pune,dealer-meet-planner-pune,high,medium,2,REWRITE EXISTING,Existing spoke page; upgrade with stage production & gifting logistics
+leadership offsite lonavala,commercial,Lonavala,/corporate-offsite-near-mumbai,corporate-offsite-lonavala,low,low,2,ADD AS SECTION,Executive retreat & boardroom setup section
+tech company annual day planner pune,commercial,Pune,/corporate-event-planner-pune,annual-corporate-meet-pune,high,medium,2,ADD AS SECTION,Add IT corporate annual bash & entertainment section to Pune corporate page
+product launch event management pune,commercial,Pune,/corporate-event-planner-pune,product-launch-event-pune,high,medium,2,REWRITE EXISTING,Existing spoke; upgrade with LED wall, keynote audio, and reveal mechanics
+hackathon venue and setup pune,commercial,Pune,/corporate-event-planner-pune,corporate-event-planner-pune,low,low,3,ADD AS SECTION,Tech conference & 24hr power/networking setup section
+what permissions are needed for wedding sound in lonavala,informational,Lonavala,/lonavala-wedding-planning-guide,sound-and-light-production-lonavala,low,low,1,ADD AS SECTION,AEO legal/police permission FAQ & checklist on guide
+what is the curfew time for music in lonavala resorts,informational,Lonavala,/lonavala-wedding-planning-guide,lonavala,low,low,1,ADD AS SECTION,10 PM outdoor noise curfew explanation & indoor after-party solutions
+how early should you book a wedding venue in lonavala,informational,Lonavala,/lonavala-wedding-planning-guide,lonavala,low,low,1,ADD AS SECTION,Booking timeline checklist (6-12 months out) on guide
+is alcohol permit required for private party in lonavala resort,informational,Lonavala,/lonavala-wedding-planning-guide,lonavala,low,low,1,ADD AS SECTION,State excise one-day FL-4 permit explanation & process
+della resorts wedding cost,informational,Lonavala,/della-resorts-wedding-planner,della-resorts-wedding-planner,high,low,1,ADD AS SECTION,Cost and package breakdown on existing Della venue page
+fariyas resort lonavala wedding price,informational,Lonavala,/fariyas-resort-wedding-planner,fariyas-resort-wedding-planner,high,low,1,ADD AS SECTION,Pricing and package estimate on existing Fariyas venue page
+aamby valley wedding cost package,informational,Lonavala,/aamby-valley-wedding-planner,aamby-valley-wedding-planner,high,low,1,ADD AS SECTION,Complete budget tier estimate on existing Aamby Valley page
+jw marriott pune wedding package cost,informational,Pune,/jw-marriott-pune-wedding-planner,jw-marriott-pune-wedding-planner,high,low,1,ADD AS SECTION,Banquet per-plate and hall rental guide on JW Marriott page
+ritz carlton pune wedding cost,informational,Pune,/ritz-carlton-pune-wedding-planner,ritz-carlton-pune-wedding-planner,high,low,1,ADD AS SECTION,Luxury wedding budget breakdown on Ritz-Carlton page
+conrad pune wedding cost,informational,Pune,/conrad-pune-wedding-planner,conrad-pune-wedding-planner,high,low,1,ADD AS SECTION,Grand ballroom packages and wedding pricing on Conrad page
+sula vineyards wedding cost nashik,informational,Nashik,/sula-vineyards-wedding-planner,sula-vineyards-wedding-planner,high,low,1,ADD AS SECTION,Vineyard wedding budget breakdown on Sula page
+wedding decor price lonavala,informational,Lonavala,/lonavala-wedding-cost,wedding-planner-lonavala,low,low,1,ADD AS SECTION,Decor cost line item table on cost guide
+dj and sound system cost for wedding lonavala,informational,Lonavala,/sound-and-light-production-lonavala,sound-and-light-production-lonavala,high,low,2,ADD AS SECTION,AV pricing tiers on sound-and-light page
+best luxury wedding resorts in lonavala,commercial,Lonavala,/wedding-venues-near-mumbai,lonavala,low,medium,1,ADD AS SECTION,Curated top 5 luxury resorts comparison on Mumbai hub
+heritage wedding venues near pune,commercial,Pune,/wedding-venues-near-pune,pune,low,low,2,ADD AS SECTION,Heritage wada and fort venue guide near Pune
+pool party venue for wedding in lonavala,commercial,Lonavala,/pool-party-event-planner-lonavala,pool-party-event-planner-lonavala,high,low,3,REWRITE EXISTING,Existing spoke; upgrade with rain dance, sound and cocktail setup
+cocktail party planner lonavala,commercial,Lonavala,/cocktail-sundowner-planner-lonavala,cocktail-sundowner-planner-lonavala,high,low,3,REWRITE EXISTING,Existing spoke; upgrade with sundowner bar themes and lighting

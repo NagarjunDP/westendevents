@@ -22,7 +22,9 @@ export type TargetLocation =
   | "Mahabaleshwar"
   | "Panchgani"
   | "Alibaug"
-  | "Lavasa";
+  | "Lavasa"
+  | "Nashik"
+  | (string & {});
 
 export interface LocalVenue {
   name: string;
@@ -102,6 +104,43 @@ export interface RelatedLink {
   description: string;
 }
 
+export interface ItineraryDay {
+  day: string;
+  title: string;
+  schedule: {
+    time: string;
+    activity?: string;
+    event?: string;
+    details?: string;
+    notes?: string;
+  }[];
+}
+
+export interface VenueComparisonItem {
+  venue: string;
+  pros: string[];
+  cons: string[];
+  bestFor: string;
+  capacity: string;
+  estimatedCost: string;
+}
+
+export interface CostDriverItem {
+  factor?: string;
+  impact?: string;
+  savingsTip?: string;
+  category?: string;
+  typicalRange?: string;
+  impactFactors?: string;
+}
+
+export interface LogisticsGuide {
+  monsoonNotes?: string;
+  noiseCurfew?: string;
+  permits?: string[];
+  travelAdvice?: string;
+}
+
 export interface SEOPageData {
   slug: string;
   targetKeyword: string;
@@ -123,6 +162,15 @@ export interface SEOPageData {
     label: string;
     value: string;
   }[];
+
+  // AEO & GEO Enhancements (Phase 2)
+  lastUpdated?: string;
+  authorByline?: {
+    name: string;
+    role: string;
+    experience?: string;
+  };
+  directAnswer?: string;
 
   // Local Trust Signals
   localSummary: string;
@@ -152,6 +200,21 @@ export interface SEOPageData {
   // Production Timeline (optional)
   timelineTitle?: string;
   timeline?: TimelineStep[];
+
+  // Detailed Itinerary (Phase 2)
+  itineraryTitle?: string;
+  itinerary?: ItineraryDay[];
+
+  // Venue Comparison Matrix (Phase 2)
+  venueComparisonTitle?: string;
+  venueComparison?: VenueComparisonItem[];
+
+  // Cost Drivers & Breakdown (Phase 2)
+  costDriversTitle?: string;
+  costDrivers?: CostDriverItem[];
+
+  // Logistics & Rules Guide (Phase 2)
+  logisticsGuide?: LogisticsGuide;
 
   // Pricing — Schema A (tiers 1-5)
   pricingSignal?: {

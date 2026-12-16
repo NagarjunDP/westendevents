@@ -42,6 +42,28 @@ export const galleryItems: GalleryItem[] = [
     span: "col-span-1 h-72 sm:h-80 md:col-span-2 md:h-[270px]"
   },
   {
+    id: "w-vid-recent-1",
+    src: "https://res.cloudinary.com/dvixsy4wh/video/upload/v1797446465/Video-55098_zwnzib.jpg",
+    title: "Recent Luxury Decoration Showcase",
+    category: "Weddings",
+    location: "Recent Decoration",
+    isVideo: true,
+    videoSrc: "https://res.cloudinary.com/dvixsy4wh/video/upload/v1797446465/Video-55098_zwnzib.mp4",
+    badge: "🎥 RECENT DECORATION",
+    span: "col-span-1 h-72 sm:h-80 md:h-[270px]"
+  },
+  {
+    id: "w-vid-recent-2",
+    src: "https://res.cloudinary.com/dvixsy4wh/video/upload/v1797446593/Video-63103_wnbc8s.jpg",
+    title: "Recent Event & Floral Decor Production",
+    category: "Weddings",
+    location: "Recent Decoration",
+    isVideo: true,
+    videoSrc: "https://res.cloudinary.com/dvixsy4wh/video/upload/v1797446593/Video-63103_wnbc8s.mp4",
+    badge: "🎥 RECENT DECORATION",
+    span: "col-span-1 h-72 sm:h-80 md:h-[270px]"
+  },
+  {
     id: "ach-3",
     src: getCdnUrl("/Video-44267-mobile-poster.jpg"),
     title: "Award Ceremony with Actor Kawaljit Singh",

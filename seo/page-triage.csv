@@ -1,0 +1,223 @@
+slug,target_keyword,tier,page_type,location,decision,reason,merge_target,priority
+lonavala,Wedding Planner & Corporate Events Lonavala,hub,hub,Lonavala,KEEP,Primary location hub — unique comprehensive content; pillar for all Lonavala spokes,,1
+pune,Wedding Planner & Corporate Events Pune,hub,hub,Pune,KEEP,Primary Pune hub — consolidation target for all Pune spokes,,1
+karjat,Wedding Planner & Events Karjat,hub,hub,Karjat,KEEP,Karjat hub — distinct hill/farmhouse audience,,1
+khandala,Wedding Planner & Events Khandala,hub,hub,Khandala,KEEP,Khandala hub — geographic proximity to Lonavala but distinct cliff-edge venue identity,,2
+mahabaleshwar,Wedding Planner & Events Mahabaleshwar,hub,hub,Mahabaleshwar,KEEP,Mahabaleshwar hub — distinct strawberry hill resort identity,,2
+alibaug,Wedding Planner & Events Alibaug,hub,hub,Alibaug,KEEP,Alibaug hub — distinct coastal villa audience,,2
+wedding-planner-lonavala,Wedding Planner in Lonavala,tier1,pillar,Lonavala,KEEP (REWRITE),Primary money page for Lonavala; needs richer content with cost ranges and real itinerary,,1
+destination-wedding-planner-lonavala,Destination Wedding Planner Lonavala,tier1,pillar,Lonavala,MERGE,Near-identical intent to wedding-planner-lonavala; 301 redirect to parent pillar,wedding-planner-lonavala,1
+luxury-wedding-planner-lonavala,Luxury Wedding Planner Lonavala,tier1,pillar,Lonavala,MERGE,Luxury modifier does not create distinct enough intent to justify separate page,wedding-planner-lonavala,1
+resort-wedding-planner-lonavala,Resort Wedding Planner Lonavala,tier1,pillar,Lonavala,MERGE,Resort wedding is a sub-type of Lonavala wedding planning — merge into pillar,wedding-planner-lonavala,1
+event-management-company-lonavala,Event Management Company Lonavala,tier1,spoke,Lonavala,REWRITE,Distinct B2B corporate intent — keep but rewrite with corporate focus and separate from wedding,,2
+corporate-event-planner-lonavala,Corporate Event Planner Lonavala,tier1,pillar,Lonavala,KEEP (REWRITE),Primary corporate money page for Lonavala — needs real corporate case study and pricing,,1
+corporate-offsite-lonavala,Corporate Offsite Lonavala,tier1,pillar,Lonavala,MERGE,Offsite is a subset of corporate events; consolidate into corporate-event-planner-lonavala,corporate-event-planner-lonavala,1
+conference-offsite-planner-lonavala,Conference Offsite Planner Lonavala,tier1,spoke,Lonavala,MERGE,Conference is already covered under corporate-event-planner-lonavala,corporate-event-planner-lonavala,2
+corporate-gala-dinner-lonavala,Corporate Gala Dinner Lonavala,tier12,spoke,Lonavala,MERGE,Gala dinner is a sub-event type; merge into corporate-event-planner-lonavala,corporate-event-planner-lonavala,2
+corporate-events-lonavala,Corporate Events Lonavala,tier1,spoke,Lonavala,MERGE,Direct duplicate intent to corporate-event-planner-lonavala,corporate-event-planner-lonavala,1
+wedding-planner-pune,Wedding Planner Pune,tier2,pillar,Pune,KEEP (REWRITE),Primary money page for Pune; needs unique content distinct from Lonavala pages,,1
+destination-wedding-planner-pune,Destination Wedding Planner Pune,tier2,pillar,Pune,MERGE,Pune destination wedding is subset of wedding-planner-pune; merge,wedding-planner-pune,1
+luxury-wedding-planner-pune,Luxury Wedding Planner Pune,tier2,pillar,Pune,MERGE,Luxury modifier insufficiently distinct from main Pune pillar,wedding-planner-pune,1
+corporate-event-planner-pune,Corporate Event Planner Pune,tier2,pillar,Pune,KEEP (REWRITE),Primary Pune corporate money page; distinct B2B intent; needs genuine content,,1
+corporate-offsite-pune,Corporate Offsite Pune,tier2,spoke,Pune,MERGE,Offsite is a subset; merge into corporate-event-planner-pune,corporate-event-planner-pune,1
+annual-corporate-meet-pune,Annual Corporate Meet Pune,tier12,spoke,Pune,MERGE,Specific event type covered by corporate-event-planner-pune,corporate-event-planner-pune,2
+conference-planner-pune,Conference Planner Pune,tier2,spoke,Pune,MERGE,Conference planning covered in corporate-event-planner-pune,corporate-event-planner-pune,2
+wedding-planner-khandala,Wedding Planner Khandala,tier3,pillar,Khandala,KEEP (REWRITE),Khandala has distinct cliff/gorge venue identity; rewrite with Dukes Retreat and Rhythm focus,,2
+destination-wedding-khandala,Destination Wedding Khandala,tier3,pillar,Khandala,MERGE,Same intent as wedding-planner-khandala,wedding-planner-khandala,2
+luxury-wedding-planner-khandala,Luxury Wedding Planner Khandala,tier3,spoke,Khandala,MERGE,Luxury modifier not distinct enough,wedding-planner-khandala,2
+corporate-offsite-khandala,Corporate Offsite Khandala,tier3,spoke,Khandala,KEEP (REWRITE),Khandala corporate is distinct (smaller scale; executive offsite focus); rewrite,,2
+executive-offsite-khandala,Executive Offsite Khandala,tier12,spoke,Khandala,MERGE,Executive offsite covered by corporate-offsite-khandala,corporate-offsite-khandala,2
+corporate-retreat-khandala,Corporate Retreat Khandala,tier8,spoke,Khandala,MERGE,Corporate retreat covered by corporate-offsite-khandala,corporate-offsite-khandala,2
+monsoon-wedding-khandala,Monsoon Wedding Khandala,tier3,spoke,Khandala,KEEP,Distinct seasonal intent — monsoon + Khandala is a real search cluster and unique angle,,2
+intimate-wedding-khandala,Intimate Wedding Khandala,tier3,spoke,Khandala,NOINDEX,Too micro; covered as a section of wedding-planner-khandala,,3
+villa-wedding-planner-khandala,Villa Wedding Planner Khandala,tier3,spoke,Khandala,NOINDEX,Villa wedding in Khandala extremely thin and low-volume; better as section,,3
+vip-villa-party-khandala,VIP Villa Party Khandala,tier13,spoke,Khandala,NOINDEX,Too specific and thin; can be a section of khandala hub,,3
+royal-maratha-wedding-decor-khandala,Royal Maratha Wedding Decor Khandala,tier13,spoke,Khandala,NOINDEX,Niche theme page with templated content; NOINDEX and link from Khandala hub,,3
+haldi-decor-planner-khandala,Haldi Decor Planner Khandala,tier11,spoke,Khandala,NOINDEX,Ceremony micro-page with templated content; Khandala Haldi volume too low,,3
+cocktail-sangeet-planner-khandala,Cocktail Sangeet Planner Khandala,tier11,spoke,Khandala,NOINDEX,Ceremony micro-page; low volume for Khandala specifically,,3
+luxury-anniversary-party-khandala,Luxury Anniversary Party Khandala,tier16,spoke,Khandala,NOINDEX,Celebration sub-type; low search volume for Khandala specifically,,3
+wedding-planner-karjat,Wedding Planner Karjat,tier4,pillar,Karjat,KEEP (REWRITE),Karjat is primary Mumbai-weekend destination; pillar page needs farmhouse/riverside focus,,1
+destination-wedding-planner-karjat,Destination Wedding Planner Karjat,tier4,pillar,Karjat,MERGE,Same intent as wedding-planner-karjat,wedding-planner-karjat,1
+resort-wedding-karjat,Resort Wedding Karjat,tier4,spoke,Karjat,MERGE,Resort wedding is a subset of wedding-planner-karjat,wedding-planner-karjat,2
+farmhouse-wedding-planner-karjat,Farmhouse Wedding Planner Karjat,tier4,spoke,Karjat,KEEP,Farmhouse is a distinct Karjat-specific intent (not covered by resort); keep and develop,,2
+budget-destination-wedding-karjat,Budget Destination Wedding Karjat,tier4,spoke,Karjat,KEEP,Budget modifier creates distinct intent from luxury pillar; Karjat is a real budget destination alternative,,2
+riverside-wedding-karjat,Riverside Wedding Karjat,tier4,spoke,Karjat,KEEP (REWRITE),Riverside is a USP of Karjat (Ulhas River); 473 impressions noted; rewrite with real riverside venues,,1
+corporate-offsite-karjat,Corporate Offsite Karjat,tier4,spoke,Karjat,KEEP (REWRITE),Karjat corporate distinct from Lonavala; weekend offsite from Mumbai focus; rewrite,,2
+corporate-retreat-karjat,Corporate Retreat Karjat,tier8,spoke,Karjat,MERGE,Retreat and offsite are same intent for Karjat,corporate-offsite-karjat,2
+radisson-blu-karjat-wedding-planner,Radisson Blu Karjat Wedding Planner,tier10,spoke,Karjat,KEEP (REWRITE),Venue-specific pages with brand name searches are high intent; rewrite with real pricing,,2
+wedding-planner-mahabaleshwar,Wedding Planner Mahabaleshwar,tier5,pillar,Mahabaleshwar,KEEP (REWRITE),Primary Mahabaleshwar page; distinct strawberry hill + romantic season identity,,2
+destination-wedding-mahabaleshwar,Destination Wedding Mahabaleshwar,tier5,pillar,Mahabaleshwar,MERGE,Same intent as wedding-planner-mahabaleshwar,wedding-planner-mahabaleshwar,2
+destination-wedding-planner-mahabaleshwar,Destination Wedding Planner Mahabaleshwar,tier5,pillar,Mahabaleshwar,MERGE,Duplicate intent,wedding-planner-mahabaleshwar,2
+luxury-wedding-mahabaleshwar,Luxury Wedding Mahabaleshwar,tier5,spoke,Mahabaleshwar,MERGE,Luxury modifier not distinct; merge into pillar,wedding-planner-mahabaleshwar,2
+resort-wedding-mahabaleshwar,Resort Wedding Mahabaleshwar,tier15,spoke,Mahabaleshwar,MERGE,Resort wedding covered by pillar,wedding-planner-mahabaleshwar,2
+corporate-offsite-mahabaleshwar,Corporate Offsite Mahabaleshwar,tier5,spoke,Mahabaleshwar,KEEP (REWRITE),Corporate retreat in Mahabaleshwar is a real market; leadership retreat focus,,2
+leadership-retreat-mahabaleshwar,Leadership Retreat Mahabaleshwar,tier12,spoke,Mahabaleshwar,MERGE,Leadership retreat is subset of corporate-offsite-mahabaleshwar,corporate-offsite-mahabaleshwar,2
+le-meridien-mahabaleshwar-wedding,Le Meridien Mahabaleshwar Wedding,tier10,spoke,Mahabaleshwar,KEEP (REWRITE),Brand+venue-specific search; keep and add real pricing and capacity,,2
+wedding-planner-alibaug,Wedding Planner Alibaug,tier6,pillar,Alibaug,KEEP (REWRITE),Alibaug is a distinct coastal villa destination; unique identity,,2
+luxury-destination-wedding-alibaug,Luxury Destination Wedding Alibaug,tier6,spoke,Alibaug,MERGE,Luxury modifier — merge into wedding-planner-alibaug,wedding-planner-alibaug,2
+villa-wedding-alibaug,Villa Wedding Alibaug,tier6,spoke,Alibaug,KEEP,Villa weddings are the primary Alibaug identity; distinct from resort weddings; keep and develop,,2
+beach-wedding-planner-alibaug,Beach Wedding Planner Alibaug,tier6,spoke,Alibaug,KEEP,Beach wedding in Alibaug is a real search intent; distinct from villa; keep,,2
+corporate-offsite-alibaug,Corporate Offsite Alibaug,tier6,spoke,Alibaug,KEEP (REWRITE),Corporate beach villa retreats from Mumbai are a real market; distinct from Lonavala/Karjat,,2
+corporate-gala-alibaug,Corporate Gala Alibaug,tier12,spoke,Alibaug,MERGE,Gala sub-type; merge into corporate-offsite-alibaug,corporate-offsite-alibaug,2
+radisson-blu-alibaug-wedding-planner,Radisson Blu Alibaug Wedding Planner,tier10,spoke,Alibaug,KEEP (REWRITE),Venue-specific brand search; worth keeping with real Radisson Alibaug content,,2
+pool-party-wedding-alibaug,Pool Party Wedding Alibaug,tier16,spoke,Alibaug,NOINDEX,Too narrow; pool party as section of villa-wedding-alibaug,,3
+sangeet-production-alibaug,Sangeet Production Alibaug,tier11,spoke,Alibaug,NOINDEX,Ceremony micro in Alibaug — too thin; integrate into wedding-planner-alibaug,,3
+sunset-cocktail-decor-alibaug,Sunset Cocktail Decor Alibaug,tier13,spoke,Alibaug,NOINDEX,Too thin; sunset cocktail as section of villa-wedding-alibaug,,3
+boho-wedding-decor-alibaug,Boho Wedding Decor Alibaug,tier13,spoke,Alibaug,NOINDEX,Niche theme; low volume for Alibaug specifically,,3
+vip-private-villa-party-alibaug,VIP Private Villa Party Alibaug,tier13,spoke,Alibaug,NOINDEX,Too specific; as section of villa-wedding-alibaug,,3
+milestone-birthday-planner-alibaug,Milestone Birthday Planner Alibaug,tier16,spoke,Alibaug,NOINDEX,Low volume; as section of alibaug hub,,3
+wedding-planner-nashik,Wedding Planner Nashik,tier7,spoke,Lonavala,KEEP (REWRITE),Nashik is the vineyard wedding capital of India; distinct identity; rewrite,,2
+luxury-vineyard-wedding-nashik,Luxury Vineyard Wedding Nashik,tier7,spoke,Lonavala,KEEP,Vineyard wedding is THE Nashik differentiator; distinct from resort weddings; keep,,2
+destination-wedding-nashik,Destination Wedding Nashik,tier7,spoke,Lonavala,MERGE,Generic destination wedding in Nashik merges into wedding-planner-nashik,wedding-planner-nashik,2
+sula-vineyards-wedding-planner-nashik,Sula Vineyards Wedding Planner Nashik,tier10,spoke,Lonavala,KEEP (REWRITE),Brand+venue search; Sula is the #1 Nashik venue; high intent; rewrite with real content,,1
+wedding-decorator-nashik,Wedding Decorator Nashik,tier7,spoke,Lonavala,MERGE,Decorator intent merges into wedding-planner-nashik; not distinct enough,wedding-planner-nashik,2
+dealer-meet-nashik,Dealer Meet Nashik,tier12,spoke,Lonavala,NOINDEX,Very specific corporate sub-type; low volume for Nashik; as section of nashik hub,,3
+destination-wedding-igatpuri,Destination Wedding Igatpuri,tier8,pillar,Lonavala,KEEP (REWRITE),Igatpuri is a distinct Taj Resort + monsoon destination; keep with real Taj content,,2
+corporate-retreat-igatpuri,Corporate Retreat Igatpuri,tier8,spoke,Lonavala,NOINDEX,Corporate retreat in Igatpuri too niche; as section of destination-wedding-igatpuri,,3
+resort-wedding-igatpuri,Resort Wedding Igatpuri,tier15,spoke,Lonavala,MERGE,Same intent as destination-wedding-igatpuri,destination-wedding-igatpuri,2
+leadership-summit-igatpuri,Leadership Summit Igatpuri,tier12,spoke,Lonavala,NOINDEX,Very niche; extremely low volume,,3
+wedding-planner-igatpuri,Wedding Planner Igatpuri,tier15,spoke,Lonavala,MERGE,Same as destination-wedding-igatpuri,destination-wedding-igatpuri,2
+destination-wedding-matheran,Destination Wedding Matheran,tier8,pillar,Lonavala,KEEP (REWRITE),Matheran (no vehicles) is genuinely unique; worth 1 strong page,,3
+destination-wedding-matheran-hill,Destination Wedding Matheran Hill,tier15,spoke,Lonavala,MERGE,EXACT duplicate of destination-wedding-matheran — 301 immediately,destination-wedding-matheran,1
+wedding-planner-matheran,Wedding Planner Matheran,tier15,spoke,Lonavala,MERGE,Same as destination-wedding-matheran,destination-wedding-matheran,2
+pawna-lake-wedding-planner,Pawna Lake Wedding Planner,tier6,spoke,Lonavala,KEEP (REWRITE),Pawna Lake camping weddings are a real distinct niche; keep,,2
+lakefront-wedding-pawna,Lakefront Wedding Pawna,tier6,spoke,Lonavala,MERGE,Same intent as pawna-lake-wedding-planner; merge,pawna-lake-wedding-planner,2
+corporate-retreat-pawna-lake,Corporate Retreat Pawna Lake,tier8,spoke,Lonavala,MERGE,Corporate retreat at Pawna Lake merges into pawna-lake-wedding-planner page (multi-event page),pawna-lake-wedding-planner,3
+wedding-planner-pawna-lake,Wedding Planner Pawna Lake,tier15,spoke,Lonavala,MERGE,Same as pawna-lake-wedding-planner,pawna-lake-wedding-planner,2
+destination-wedding-mulshi,Destination Wedding Mulshi,tier8,spoke,Lonavala,KEEP,Mulshi is distinct (lake + hill; near Pune); real search volume; keep and develop,,3
+villa-wedding-mulshi,Villa Wedding Mulshi,tier8,spoke,Lonavala,MERGE,Merge into destination-wedding-mulshi,destination-wedding-mulshi,3
+corporate-offsite-mulshi,Corporate Offsite Mulshi,tier8,spoke,Lonavala,MERGE,Merge into destination-wedding-mulshi as corporate section,destination-wedding-mulshi,3
+wedding-planner-mulshi,Wedding Planner Mulshi,tier15,spoke,Lonavala,MERGE,Merge into destination-wedding-mulshi,destination-wedding-mulshi,3
+corporate-retreat-mulshi,Corporate Retreat Mulshi,tier8,spoke,Lonavala,MERGE,Same destination; merge,destination-wedding-mulshi,3
+corporate-retreat-mulshi-lake,Corporate Retreat Mulshi Lake,tier8,spoke,Lonavala,MERGE,Duplicate of corporate-retreat-mulshi,destination-wedding-mulshi,3
+destination-wedding-panchgani,Destination Wedding Panchgani,tier15,spoke,Panchgani,KEEP,Panchgani Table Land is a distinct location; keep 1 strong page,,3
+table-land-view-wedding-panchgani,Table Land View Wedding Panchgani,tier13,spoke,Panchgani,MERGE,Table Land is THE Panchgani USP; merge into destination-wedding-panchgani as primary content,destination-wedding-panchgani,3
+executive-offsite-panchgani,Executive Offsite Panchgani,tier12,spoke,Panchgani,MERGE,Merge into destination-wedding-panchgani as corporate section,destination-wedding-panchgani,3
+corporate-retreat-panchgani,Corporate Retreat Panchgani,tier8,spoke,Panchgani,MERGE,Same as executive-offsite-panchgani,destination-wedding-panchgani,3
+wedding-planner-panchgani,Wedding Planner Panchgani,tier15,spoke,Panchgani,MERGE,Same as destination-wedding-panchgani,destination-wedding-panchgani,3
+wedding-decorator-panchgani,Wedding Decorator Panchgani,tier15,spoke,Panchgani,MERGE,Decorator intent; merge into destination-wedding-panchgani,destination-wedding-panchgani,3
+destination-wedding-lavasa,Lakefront Wedding Lavasa,tier6,spoke,Lavasa,KEEP (REWRITE),Lavasa is a distinct European-style hill city; real search volume,,3
+lakefront-wedding-lavasa,Lakefront Wedding Lavasa,tier6,spoke,Lavasa,MERGE,Same as destination-wedding-lavasa,lakefront-wedding-lavasa,3
+corporate-team-outing-lavasa,Corporate Team Outing Lavasa,tier12,spoke,Lavasa,MERGE,Merge into lavasa hub/page as corporate section,lakefront-wedding-lavasa,3
+corporate-offsite-lavasa,Corporate Offsite Lavasa,tier8,spoke,Lavasa,MERGE,Same destination; merge,lakefront-wedding-lavasa,3
+wedding-planner-lavasa,Wedding Planner Lavasa,tier15,spoke,Lavasa,MERGE,Same as lakefront-wedding-lavasa,lakefront-wedding-lavasa,3
+destination-wedding-wai,Destination Wedding Wai,tier15,spoke,Mahabaleshwar,NOINDEX,Wai is very niche; keep URL but noindex; add as section of Mahabaleshwar hub,,3
+resort-wedding-wai,Resort Wedding Wai,tier15,spoke,Mahabaleshwar,NOINDEX,Same — too thin for Wai,,3
+wedding-planner-wai,Wedding Planner Wai,tier15,spoke,Mahabaleshwar,NOINDEX,Same — too thin for Wai,,3
+destination-wedding-sangamner,Destination Wedding Sangamner,tier15,spoke,Lonavala,NOINDEX,Sangamner is extremely niche; no meaningful search volume expected,,3
+corporate-retreat-sangamner,Corporate Retreat Sangamner,tier8,spoke,Lonavala,NOINDEX,Same — too thin,,3
+wedding-planner-sangamner,Wedding Planner Sangamner,tier15,spoke,Lonavala,NOINDEX,Same — too thin,,3
+destination-wedding-kolad,Destination Wedding Kolad,tier8,spoke,Lonavala,KEEP,Kolad is distinct (river rafting + farmhouse; Mumbai adventure crowd); real niche,,3
+resort-wedding-kolad,Resort Wedding Kolad,tier15,spoke,Lonavala,MERGE,Same intent; merge into destination-wedding-kolad,destination-wedding-kolad,3
+corporate-team-outing-kolad,Corporate Team Outing Kolad,tier12,spoke,Lonavala,MERGE,Kolad corporate = adventure + team building; merge into destination-wedding-kolad,destination-wedding-kolad,3
+wedding-planner-kolad,Wedding Planner Kolad,tier15,spoke,Lonavala,MERGE,Same; merge,destination-wedding-kolad,3
+destination-wedding-tamhini,Corporate Retreat Tamhini,tier15,spoke,Lonavala,NOINDEX,Tamhini Ghat is scenic but no resort infrastructure; noindex,,3
+corporate-retreat-tamhini,Corporate Retreat Tamhini,tier8,spoke,Lonavala,NOINDEX,Same — too thin,,3
+wedding-planner-tamhini-ghat,Wedding Planner Tamhini Ghat,tier15,spoke,Lonavala,NOINDEX,Same — too thin,,3
+wedding-photographer-videographer-lonavala,Wedding Photographer Videographer Lonavala,tier9,spoke,Lonavala,KEEP (REWRITE),Photography is a distinct service; real search volume; rewrite with portfolio focus,,2
+pre-wedding-shoot-lonavala,Pre Wedding Shoot Lonavala,tier9,spoke,Lonavala,KEEP (REWRITE),Pre-wedding shoots are a real distinct search; keep and add location list,,2
+pre-wedding-shoot-locations-pune,Pre Wedding Shoot Locations Pune,tier9,spoke,Pune,KEEP,Informational intent; different audience; keep and develop with real location list,,2
+pre-wedding-shoot-koregaon-park-pune,Pre Wedding Shoot Koregaon Park,tier14,spoke,Pune,MERGE,Too micro; merge into pre-wedding-shoot-locations-pune,pre-wedding-shoot-locations-pune,3
+sound-and-light-production-lonavala,Sound & Light Production Lonavala,tier9,spoke,Lonavala,KEEP (REWRITE),AV/production is a real B2B service search; distinct from wedding; rewrite with JBL VRX specs,,2
+led-stage-setup-lonavala,LED Stage Setup Lonavala,tier11,spoke,Lonavala,MERGE,LED stage is subset of sound-and-light-production-lonavala,sound-and-light-production-lonavala,2
+sound-and-light-production-pune,Sound & Light Production Pune,tier9,spoke,Pune,KEEP (REWRITE),Same as Lonavala version but Pune-specific; keep with Pune content,,2
+sound-and-stage-setup-pune,Sound & Stage Setup Pune,tier9,spoke,Pune,MERGE,Duplicate of sound-and-light-production-pune,sound-and-light-production-pune,2
+led-stage-setup-pune,LED Stage Setup Pune,tier11,spoke,Pune,MERGE,LED stage is subset of sound-and-light-production-pune,sound-and-light-production-pune,2
+product-launch-event-lonavala,Product Launch Event Lonavala,tier9,spoke,Lonavala,KEEP (REWRITE),Product launches in Lonavala resort = real corporate sub-category; distinct from generic corporate,,2
+product-launch-event-planner-pune,Product Launch Event Planner Pune,tier12,spoke,Pune,KEEP (REWRITE),Product launch in Pune is high-intent B2B; distinct from general corporate events,,2
+corporate-product-launch-pune,Corporate Product Launch Pune,tier12,spoke,Pune,MERGE,Same intent as product-launch-event-planner-pune,product-launch-event-planner-pune,2
+dealer-meet-event-planner-lonavala,Dealer Meet Event Planner Lonavala,tier12,spoke,Lonavala,KEEP,Dealer meets are a real niche corporate category with Lonavala resort demand; keep,,2
+dealer-meet-event-planner-pune,Dealer Meet Event Planner Pune,tier12,spoke,Pune,KEEP,Pune dealer meets are a real corporate niche; keep,,2
+tech-conference-lonavala,Tech Conference Lonavala,tier12,spoke,Lonavala,KEEP,IT/tech conference is a real Lonavala corporate sub-category; Pune IT belt market,,2
+tech-conference-planner-pune,Tech Conference Planner Pune,tier12,spoke,Pune,KEEP,Pune is a major tech hub; real demand; keep,,2
+team-outing-planner-lonavala,Team Outing Planner Lonavala,tier9,spoke,Lonavala,KEEP (REWRITE),Team outing is a distinct short-trip corporate category; different from multi-day offsite,,2
+corporate-team-building-lonavala,Corporate Team Building Lonavala,tier12,spoke,Lonavala,MERGE,Team building is a sub-type of team outing; merge,team-outing-planner-lonavala,2
+team-building-events-pune,Team Building Events Pune,tier12,spoke,Pune,KEEP,Pune has real in-city team building demand; distinct from resort offsites,,2
+leadership-retreat-planner-lonavala,Leadership Retreat Planner Lonavala,tier12,spoke,Lonavala,MERGE,Leadership retreat is a sub-type of corporate-event-planner-lonavala,corporate-event-planner-lonavala,2
+leadership-retreat-planner-pune,Leadership Retreat Planner Pune,tier12,spoke,Pune,MERGE,Leadership retreat merges into corporate-event-planner-pune,corporate-event-planner-pune,2
+annual-award-gala-lonavala,Annual Award Gala Lonavala,tier12,spoke,Lonavala,MERGE,Award gala is sub-type of corporate events; merge into corporate-event-planner-lonavala,corporate-event-planner-lonavala,2
+annual-award-gala-pune,Annual Award Gala Pune,tier12,spoke,Pune,MERGE,Same for Pune,corporate-event-planner-pune,2
+della-resorts-wedding-planner,Della Resorts Wedding Planner Lonavala,tier10,spoke,Lonavala,KEEP (REWRITE),Della is Lonavala's #1 venue; brand + venue search is high intent; rewrite with real content,,1
+wedding-planner-della-resorts-lonavala,Wedding Planner at Della Resorts,tier10,spoke,Lonavala,MERGE,Duplicate of della-resorts-wedding-planner; 301 redirect,della-resorts-wedding-planner,1
+fariyas-resort-wedding-lonavala,Fariyas Resort Wedding Lonavala,tier10,spoke,Lonavala,KEEP (REWRITE),Fariyas is a top Lonavala venue; real brand search; rewrite,,1
+aamby-valley-wedding-planner,Aamby Valley Wedding Planner,tier10,spoke,Lonavala,KEEP (REWRITE),Aamby Valley is unique (private airstrip); high-ticket brand search; rewrite,,1
+jw-marriott-pune-wedding-planner,JW Marriott Pune Wedding Planner,tier10,spoke,Pune,KEEP (REWRITE),JW Marriott Pune is a top Pune luxury wedding venue; real brand search,,1
+ritz-carlton-pune-wedding-planner,Ritz-Carlton Pune Wedding Planner,tier10,spoke,Pune,KEEP (REWRITE),Ritz-Carlton Pune is ultra-luxury; real brand search; rewrite with real pricing,,1
+the-conrad-pune-wedding-planner,Conrad Pune Wedding Planner,tier10,spoke,Pune,KEEP (REWRITE),Conrad Pune is a top luxury hotel; real brand search,,1
+haldi-decor-planner-lonavala,Haldi Decor Planner Lonavala,tier11,spoke,Lonavala,REWRITE,Haldi is a real search term for Lonavala destination weddings; rewrite with unique content distinguishing from other locations,,2
+haldi-decor-planner-pune,Haldi Decor Planner Pune,tier11,spoke,Pune,NOINDEX,Too similar to Lonavala version; NOINDEX; add content to wedding-planner-pune,,3
+haldi-ceremony-planner-karjat,Haldi Ceremony Planner Karjat,tier11,spoke,Karjat,NOINDEX,Too thin; add as section of wedding-planner-karjat,,3
+haldi-decor-planner-khandala,Haldi Decor Planner Khandala,tier11,spoke,Khandala,NOINDEX,Too thin; add as section of wedding-planner-khandala,,3
+mehendi-ceremony-planner-pune,Mehendi Ceremony Planner Pune,tier11,spoke,Pune,NOINDEX,Too thin and templated; add as section of wedding-planner-pune,,3
+mehendi-ceremony-planner-mahabaleshwar,Mehendi Ceremony Planner Mahabaleshwar,tier11,spoke,Mahabaleshwar,NOINDEX,Too thin; add as section of wedding-planner-mahabaleshwar,,3
+mehendi-decoration-lonavala,Mehendi Decoration Lonavala,tier1,spoke,Lonavala,REWRITE,Mehendi decor in Lonavala is a real search; can be merged into haldi-decor-planner-lonavala or rewritten standalone,,2
+sangeet-planner-lonavala,Sangeet Planner Lonavala,tier1,spoke,Lonavala,REWRITE,Sangeet planning for Lonavala is a real search; rewrite with Della/Fariyas Sangeet focus,,2
+sangeet-production-pune,Sangeet Production Pune,tier11,spoke,Pune,NOINDEX,Too templated; Pune Sangeet covered by wedding-planner-pune,,3
+sangeet-production-alibaug,Sangeet Production Alibaug,tier11,spoke,Alibaug,NOINDEX,Too thin; add as section of wedding-planner-alibaug,,3
+sangeet-planner-baner-pune,Sangeet Planner Baner Pune,tier14,spoke,Pune,NOINDEX,Too micro-local and thin; add as section of pune hub,,3
+reception-stage-decorator-lonavala,Reception Stage Decorator Lonavala,tier11,spoke,Lonavala,MERGE,Reception decorator merges into mandap-decorator-lonavala,mandap-decorator-lonavala,2
+reception-stage-decorator-pune,Reception Stage Decorator Pune,tier11,spoke,Pune,NOINDEX,Too templated; covered by wedding-planner-pune,,3
+reception-stage-decorator-karjat,Reception Stage Decorator Karjat,tier11,spoke,Karjat,NOINDEX,Too thin; covered by wedding-planner-karjat,,3
+luxury-reception-planner-pune,Luxury Reception Planner Pune,tier2,spoke,Pune,MERGE,Reception planning merges into wedding-planner-pune,wedding-planner-pune,2
+reception-planner-koregaon-park-pune,Reception Planner Koregaon Park,tier14,spoke,Pune,NOINDEX,Too micro; covered by wedding-planner-koregaon-park-pune which itself is being noindexed,,3
+mandap-decorator-lonavala,Mandap Decorator Lonavala,tier1,spoke,Lonavala,KEEP (REWRITE),Mandap decorator Lonavala is a real standalone search; rewrite with real mandap portfolio,,2
+mandap-decorator-karjat,Mandap Decorator Karjat,tier11,spoke,Karjat,MERGE,Merge into wedding-planner-karjat as mandap section,wedding-planner-karjat,2
+floral-mandap-decorator-karjat,Floral Mandap Decorator Karjat,tier11,spoke,Karjat,MERGE,Duplicate of mandap-decorator-karjat,wedding-planner-karjat,2
+glasshouse-mandap-decor-lonavala,Glasshouse Mandap Decor Lonavala,tier13,spoke,Lonavala,NOINDEX,Niche theme; add as section of mandap-decorator-lonavala,,3
+glasshouse-mandap-mahabaleshwar,Glasshouse Mandap Mahabaleshwar,tier13,spoke,Mahabaleshwar,NOINDEX,Too thin; add as section of wedding-planner-mahabaleshwar,,3
+vintage-mandap-decorator-lonavala,Vintage Mandap Decorator Lonavala,tier11,spoke,Lonavala,MERGE,Vintage mandap is a variant; merge into mandap-decorator-lonavala,mandap-decorator-lonavala,2
+vintage-mandap-decorator-pune,Vintage Mandap Decorator Pune,tier11,spoke,Pune,NOINDEX,Too thin; covered by wedding-planner-pune,,3
+vintage-mandap-decorator-mahabaleshwar,Vintage Mandap Decorator Mahabaleshwar,tier11,spoke,Mahabaleshwar,NOINDEX,Too thin,,3
+floral-installation-wedding-lonavala,Floral Installation Wedding Lonavala,tier13,spoke,Lonavala,KEEP,Floral installation as a distinct service (not general decor) is real; keep with portfolio,,2
+floral-installation-wedding-pune,Floral Installation Wedding Pune,tier13,spoke,Pune,NOINDEX,Too templated; add as section of mandap coverage in Pune,,3
+boho-wedding-decor-lonavala,Boho Wedding Decor Lonavala,tier13,spoke,Lonavala,KEEP,Boho wedding is a distinct theme with real search volume; keep and develop,,3
+boho-wedding-decor-pune,Boho Wedding Decor Pune,tier13,spoke,Pune,NOINDEX,Too thin for Pune; add as section of wedding-decorator-pune,,3
+boho-wedding-decor-karjat,Boho Wedding Decor Karjat,tier13,spoke,Karjat,NOINDEX,Too thin for Karjat; add as section of wedding-planner-karjat,,3
+royal-maratha-wedding-decor-lonavala,Royal Maratha Wedding Decor Lonavala,tier13,spoke,Lonavala,KEEP,Royal Maratha is a distinct cultural wedding type in Maharashtra with real search demand; keep,,2
+royal-maratha-wedding-decor-pune,Royal Maratha Wedding Decor Pune,tier13,spoke,Pune,REWRITE,Pune has largest Maratha community; keep but rewrite with unique content distinct from Lonavala,,2
+royal-maratha-wedding-decor-pune-west,Royal Maratha Wedding Decor Baner,tier13,spoke,Pune,MERGE,Micro-local variant; merge into royal-maratha-wedding-decor-pune,royal-maratha-wedding-decor-pune,3
+royal-maratha-wedding-decor-khandala,Royal Maratha Wedding Decor Khandala,tier13,spoke,Khandala,NOINDEX,Too thin for Khandala,,3
+vip-private-villa-party-lonavala,VIP Private Villa Party Lonavala,tier13,spoke,Lonavala,NOINDEX,Too niche; add as section of lonavala hub,,3
+sunset-cocktail-decor-lonavala,Sunset Cocktail Decor Lonavala,tier13,spoke,Lonavala,NOINDEX,Sunset cocktail as section of lonavala hub or wedding-planner-lonavala,,3
+sunset-cocktail-decor-pune,Sunset Cocktail Decor Pune,tier13,spoke,Pune,NOINDEX,Too thin,,3
+pool-party-wedding-lonavala,Pool Party Wedding Lonavala,tier16,spoke,Lonavala,NOINDEX,Too niche; section of lonavala hub,,3
+pool-party-wedding-pune,Pool Party Wedding Pune,tier16,spoke,Pune,NOINDEX,Too niche,,3
+wedding-decorator-lonavala,Wedding Decorator Lonavala,tier1,spoke,Lonavala,MERGE,Wedding decorator merges into mandap-decorator-lonavala or wedding-planner-lonavala pillar,wedding-planner-lonavala,2
+wedding-decorator-pune,Wedding Decorator Pune,tier2,spoke,Pune,MERGE,Decorator merges into wedding-planner-pune,wedding-planner-pune,2
+wedding-decorator-karjat,Wedding Decorator Karjat,tier4,spoke,Karjat,MERGE,Merge into wedding-planner-karjat,wedding-planner-karjat,2
+wedding-decorator-khandala,Wedding Decorator Khandala,tier3,spoke,Khandala,MERGE,Merge into wedding-planner-khandala,wedding-planner-khandala,2
+wedding-decorator-mahabaleshwar,Wedding Decorator Mahabaleshwar,tier5,spoke,Mahabaleshwar,MERGE,Merge into wedding-planner-mahabaleshwar,wedding-planner-mahabaleshwar,2
+wedding-decorator-baner-pune,Wedding Decorator Baner,tier14,spoke,Pune,NOINDEX,Too micro-local; noindex,,3
+wedding-decorator-kalyani-nagar-pune,Wedding Decorator Kalyani Nagar,tier14,spoke,Pune,NOINDEX,Too micro-local; noindex,,3
+wedding-decorator-koregaon-park-pune,Wedding Decorator Koregaon Park,tier14,spoke,Pune,NOINDEX,Too micro-local; noindex,,3
+wedding-decorator-kothrud-pune,Wedding Decorator Kothrud,tier14,spoke,Pune,NOINDEX,Too micro-local; noindex,,3
+wedding-decorator-nashik,Wedding Decorator Nashik,tier7,spoke,Lonavala,MERGE,Merge into wedding-planner-nashik,wedding-planner-nashik,2
+wedding-decorator-panchgani,Wedding Decorator Panchgani,tier15,spoke,Panchgani,MERGE,Merge into destination-wedding-panchgani,destination-wedding-panchgani,3
+wedding-planner-koregaon-park-pune,Wedding Planner Koregaon Park,tier14,spoke,Pune,NOINDEX,Micro-local; Pune locality pages all have identical templated content,,3
+wedding-planner-kalyani-nagar-pune,Wedding Planner Kalyani Nagar,tier14,spoke,Pune,NOINDEX,Same — identical template; noindex,,3
+wedding-planner-viman-nagar-pune,Wedding Planner Viman Nagar,tier14,spoke,Pune,NOINDEX,Same — identical template; noindex,,3
+wedding-planner-kothrud-pune,Wedding Planner Kothrud,tier14,spoke,Pune,NOINDEX,Same — identical template; noindex,,3
+wedding-planner-aundh-pune,Wedding Planner Aundh,tier14,spoke,Pune,NOINDEX,Same — identical template; noindex,,3
+wedding-planner-baner-pune,Wedding Planner Baner,tier14,spoke,Pune,NOINDEX,Same — identical template; noindex,,3
+wedding-planner-senapati-bapat-road-pune,Wedding Planner Senapati Bapat Road,tier14,spoke,Pune,NOINDEX,Same — identical template; noindex,,3
+bavdhan-baner-wedding-planner,Wedding Planner Bavdhan-Baner,tier14,spoke,Pune,NOINDEX,Same — identical template; noindex,,3
+wedding-planner-magarpatta-pune,Wedding Planner Magarpatta,tier14,spoke,Pune,NOINDEX,Same — identical template; noindex,,3
+wedding-planner-kharadi-pune,Wedding Planner Kharadi,tier14,spoke,Pune,NOINDEX,Same — identical template; noindex,,3
+wedding-planner-pimple-saudagar-pune,Wedding Planner Pimple Saudagar,tier14,spoke,Pune,NOINDEX,Same — identical template; noindex,,3
+wedding-planner-hadapsar-pune,Wedding Planner Hadapsar,tier14,spoke,Pune,NOINDEX,Same — identical template; noindex,,3
+wedding-planner-wakad-pimple-saudagar,Wedding Planner Wakad,tier14,spoke,Pune,NOINDEX,Same — identical template; noindex,,3
+corporate-event-planner-baner-pune,Corporate Event Planner Baner,tier14,spoke,Pune,NOINDEX,Micro-local corporate; identical template; noindex,,3
+corporate-event-planner-kharadi-pune,Corporate Event Planner Kharadi,tier14,spoke,Pune,NOINDEX,Same — noindex,,3
+corporate-event-planner-magarpatta-pune,Corporate Event Planner Magarpatta,tier14,spoke,Pune,NOINDEX,Same — noindex,,3
+hinjawadi-corporate-event-planner,Corporate Event Planner Hinjawadi,tier14,spoke,Pune,NOINDEX,Hinjawadi IT is real but page is identical template; noindex and add as section of corporate-event-planner-pune,,3
+milestone-birthday-planner-lonavala,Milestone Birthday Planner Lonavala,tier16,spoke,Lonavala,KEEP,Birthday celebrations in Lonavala resort is a real search; keep and add cost/capacity content,,3
+milestone-birthday-planner-pune,Milestone Birthday Planner Pune,tier16,spoke,Pune,KEEP,Milestone birthday planner Pune is a real search; distinct from wedding; keep,,3
+milestone-birthday-planner-karjat,Milestone Birthday Planner Karjat,tier16,spoke,Karjat,NOINDEX,Too thin for Karjat; add as section of karjat hub,,3
+baby-shower-decorator-lonavala,Baby Shower Decorator Lonavala,tier16,spoke,Lonavala,NOINDEX,Very niche; add as section of lonavala hub or milestone-birthday-planner-lonavala,,3
+baby-shower-decorator-pune,Baby Shower Decorator Pune,tier16,spoke,Pune,NOINDEX,Too thin; add as section of pune hub,,3
+naming-ceremony-planner-lonavala,Naming Ceremony Planner Lonavala,tier16,spoke,Lonavala,NOINDEX,Too niche for standalone page,,3
+naming-ceremony-planner-pune,Naming Ceremony Planner Pune,tier16,spoke,Pune,NOINDEX,Too niche for standalone page,,3
+50th-anniversary-planner-lonavala,50th Anniversary Planner Lonavala,tier16,spoke,Lonavala,NOINDEX,Too niche; add as section of milestone-birthday-planner-lonavala,,3
+50th-anniversary-planner-pune,50th Anniversary Planner Pune,tier16,spoke,Pune,NOINDEX,Same — noindex,,3
+50th-anniversary-planner-mahabaleshwar,50th Anniversary Planner Mahabaleshwar,tier16,spoke,Mahabaleshwar,NOINDEX,Too thin for Mahabaleshwar,,3
+anniversary-party-planner-lonavala,Anniversary Party Planner Lonavala,tier16,spoke,Lonavala,NOINDEX,Too similar to milestone-birthday-planner-lonavala; merge,,3

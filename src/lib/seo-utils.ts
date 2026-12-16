@@ -94,7 +94,12 @@ export function buildPageSchemas(page: SEOPageData) {
     "sameAs": [
       "https://instagram.com/westendevents",
       "https://youtube.com/@westendevents3797"
-    ]
+    ],
+    "serviceLocation": (page.empanelledVenues ?? []).map((v) => ({
+      "@type": "Place",
+      "name": v.name,
+      "description": `${v.type} in ${page.location}. Guest capacity: ${v.guestCapacity}. ${v.highlight}`
+    }))
   };
 
   const breadcrumbSchema = {
@@ -108,10 +113,15 @@ export function buildPageSchemas(page: SEOPageData) {
     }))
   };
 
-  const faqSchema = {
+  const validFaqs = (page.faqs ?? []).filter((f) => {
+    const ans = f.answer ?? [f.directAnswer, f.detailedAnswer].filter(Boolean).join(" ");
+    return f.question && ans.trim().length > 0;
+  });
+
+  const faqSchema = validFaqs.length > 0 ? {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": (page.faqs ?? []).map((faq) => ({
+    "mainEntity": validFaqs.map((faq) => ({
       "@type": "Question",
       "name": faq.question,
       "acceptedAnswer": {
@@ -119,7 +129,7 @@ export function buildPageSchemas(page: SEOPageData) {
         "text": faq.answer ?? [faq.directAnswer, faq.detailedAnswer].filter(Boolean).join(" ")
       }
     }))
-  };
+  } : null;
 
   const serviceSchema = {
     "@context": "https://schema.org",
@@ -129,13 +139,16 @@ export function buildPageSchemas(page: SEOPageData) {
     "provider": {
       "@type": "LocalBusiness",
       "name": "Westend Events",
-      "telephone": "+91 99235 90038"
+      "telephone": "+91 99235 90038",
+      "url": "https://www.westendevent.com",
+      "image": "https://www.westendevent.com/logo.png"
     },
     "areaServed": {
       "@type": "City",
       "name": page.location
     },
-    "description": page.metaDescription
+    "description": page.metaDescription,
+    "serviceOutput": "Turnkey Event Management, Bespoke Stage & Mandap Decor, JBL Sound & AV Production"
   };
 
   return {

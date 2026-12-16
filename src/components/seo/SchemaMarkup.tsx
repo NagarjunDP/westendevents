@@ -1,7 +1,7 @@
 export function LocalBusinessSchema({ location = "Lonavla, Maharashtra" }: { location?: string }) {
   const schema = {
     "@context": "https://schema.org",
-    "@type": ["LocalBusiness", "EventVenue"],
+    "@type": ["LocalBusiness", "EventPlanner"],
     "name": "Westend Events",
     "description": `Luxury destination wedding planners and event management company in ${location}.`,
     "url": "https://www.westendevent.com",
@@ -9,8 +9,10 @@ export function LocalBusinessSchema({ location = "Lonavla, Maharashtra" }: { loc
     "telephone": "+91 99235 90038",
     "address": {
       "@type": "PostalAddress",
+      "streetAddress": "Bhangarwadi",
       "addressLocality": "Lonavla",
       "addressRegion": "Maharashtra",
+      "postalCode": "410401",
       "addressCountry": "IN"
     },
     "geo": {

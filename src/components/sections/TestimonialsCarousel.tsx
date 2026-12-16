@@ -13,7 +13,54 @@ export interface Testimonial {
 }
 
 export function TestimonialsCarousel() {
+  const highlightedReview: Testimonial = {
+    text: "westend - superb decor, very cooperative and adaptive, ready to understand and most genuine and helpful people of the team Sandeepji, Om, Chinmay, Prathiksha",
+    author: "Megha Ji Tulsian",
+    meta: "SP Tulsian Group · Featured Client Feedback",
+    rating: 5,
+  };
+
   const testimonials: Testimonial[] = [
+    {
+      text: "Reasonable price. It was an awesome experience working with Westend Events team. Great collaboration and flexibility to meet the requirements. This whole event right from the start to end was exceptionally designed and very well executed. Thanks to the entire Westend Events team.",
+      author: "Nitin Saxena",
+      meta: "Verified Google Review (4 Reviews) · 5 Stars",
+      rating: 5,
+      isGoogleReview: true,
+      googleReviewUrl: "https://www.google.com/maps/contrib/110975651952152303657/reviews?hl=en-IN"
+    },
+    {
+      text: "Excellent work and quality decor",
+      author: "LALIT JAIN",
+      meta: "Verified Google Review (3 Reviews) · 5 Stars",
+      rating: 5,
+      isGoogleReview: true,
+      googleReviewUrl: "https://www.google.com/maps/contrib/100355420134453973296/reviews?hl=en-IN"
+    },
+    {
+      text: "",
+      author: "Mehulkumar Oswal",
+      meta: "Google Local Guide (14 Reviews) · 5 Stars",
+      rating: 5,
+      isGoogleReview: true,
+      googleReviewUrl: "https://www.google.com/maps/contrib/105583349070611602456/reviews?hl=en-IN"
+    },
+    {
+      text: "Ashaji, just wanted to say a massive thank 😊 you for making our event incredible! It was truly unforgettable, The decor was stunning! 🌟 Your creativity and attention to detail really brought the whole event together.",
+      author: "Dimple Parikh",
+      meta: "Verified Google Review (5 Reviews) · 5 Stars",
+      rating: 5,
+      isGoogleReview: true,
+      googleReviewUrl: "https://www.google.com/maps/contrib/117554188383249351583/reviews?hl=en-IN"
+    },
+    {
+      text: "I’ve been clear for almost two years that whenever I got married, I wanted them to handle my entire wedding.",
+      author: "Utsavi Thakkar",
+      meta: "Google Local Guide (11 Reviews) · 5 Stars",
+      rating: 5,
+      isGoogleReview: true,
+      googleReviewUrl: "https://www.google.com/maps/contrib/116477355196600764732/reviews?hl=en-IN"
+    },
     {
       text: "A huge thank you to the Westend Events team for making our celebration better than imagined. What touched us most was their personal involvement — they handled everything like family! The décor was stunning, arrangements on point, and staff polite and coordinated.",
       author: "Tajammul Kazi",
@@ -89,6 +136,36 @@ export function TestimonialsCarousel() {
         </motion.h2>
       </div>
 
+      {/* HIGHLIGHTED CLIENT REVIEW (SP TULSIAN GROUP) */}
+      <div className="max-w-4xl mx-auto px-5 sm:px-8 mb-10 md:mb-12">
+        <div className="bg-white p-6 sm:p-8 border-2 border-[var(--color-brand-gold)] rounded-2xl shadow-lg relative overflow-hidden text-left">
+          <div className="absolute top-3 right-5 font-serif text-[70px] leading-none text-[var(--color-brand-gold)] opacity-20 select-none pointer-events-none">
+            “
+          </div>
+          <div className="flex flex-wrap items-center justify-between gap-3 mb-4">
+            <div className="flex items-center gap-1 text-amber-500">
+              {[...Array(highlightedReview.rating)].map((_, i) => (
+                <Star key={i} size={16} fill="currentColor" />
+              ))}
+            </div>
+            <span className="inline-flex items-center gap-1.5 text-[10px] font-mono font-bold uppercase tracking-widest text-[#0E0A07] bg-[var(--color-brand-gold)]/20 px-3 py-1 rounded-full border border-[var(--color-brand-gold)]/50">
+              ★ Highlighted Client Review
+            </span>
+          </div>
+          <p className="font-serif italic text-[#0E0A07] text-base sm:text-lg leading-relaxed mb-5 relative z-10">
+            "{highlightedReview.text}"
+          </p>
+          <div className="pt-4 border-t border-[#F2E8DD]">
+            <div className="font-serif text-base font-bold text-[#0E0A07]">
+              {highlightedReview.author}
+            </div>
+            <div className="font-mono text-[11px] text-[#8A7663] font-semibold uppercase tracking-wider mt-0.5">
+              {highlightedReview.meta}
+            </div>
+          </div>
+        </div>
+      </div>
+
       {/* CONTINUOUS SMOOTH SLIDING MARQUEE CAROUSEL */}
       <div className="relative w-full overflow-hidden py-4">
         
@@ -127,7 +204,7 @@ export function TestimonialsCarousel() {
 
               {/* Review Paragraph */}
               <p className="font-serif italic text-[#0E0A07] text-sm sm:text-base leading-relaxed mb-6 flex-grow relative z-10">
-                "{t.text}"
+                {t.text ? `"${t.text}"` : "5-Star Google Rating"}
               </p>
 
               {/* Author & Metadata */}
@@ -157,6 +234,27 @@ export function TestimonialsCarousel() {
           ))}
         </div>
 
+      </div>
+
+      {/* RECENT VIDEO REVIEW */}
+      <div className="max-w-3xl mx-auto px-5 sm:px-8 mt-10 md:mt-14">
+        <div className="text-center mb-5">
+          <span className="eyebrow inline-flex items-center gap-2 font-mono font-bold tracking-[0.25em]">
+            <span>RECENT VIDEO REVIEW</span>
+          </span>
+        </div>
+        <div className="rounded-2xl overflow-hidden border border-[#EADBCE] shadow-xl bg-black">
+          <iframe
+            src="https://player.cloudinary.com/embed/?cloud_name=dvixsy4wh&public_id=Video-60302_t82uvv"
+            width="640"
+            height="360"
+            style={{ height: "auto", width: "100%", aspectRatio: "640 / 360" }}
+            allow="autoplay; fullscreen; encrypted-media; picture-in-picture"
+            allowFullScreen
+            className="border-0 block"
+            title="Recent Client Video Review"
+          />
+        </div>
       </div>
 
     </section>
