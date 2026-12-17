@@ -224,7 +224,7 @@ export function ContactSection() {
                       <span>★ 4.9 / 5.0</span>
                       <span className="text-[#4A3E31] font-normal">• 100+ Verified Reviews</span>
                     </div>
-                    <span className="text-[11px] text-[#4A3E31] font-mono block">Google Business Profile • Lonavla & Pune</span>
+                    <span className="text-[11px] text-[#4A3E31] font-mono block">Verified Google Reviews • Lonavla & Pune</span>
                   </div>
                 </div>
 

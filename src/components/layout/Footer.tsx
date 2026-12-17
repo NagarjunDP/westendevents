@@ -259,25 +259,16 @@ export function Footer() {
                 />
               </div>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-1">
+              <div className="pt-1">
                 <a
                   href="https://www.google.com/maps/search/?api=1&query=Westend+Events+Bhangarwadi+Lonavla+Maharashtra+410401"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl bg-[#1D150E] border border-[var(--color-brand-gold)]/40 text-[var(--color-brand-gold)] text-[11px] font-mono font-bold hover:bg-[var(--color-brand-gold)] hover:text-[#0E0A07] transition-all duration-300 shadow-sm"
+                  className="w-full inline-flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl bg-[#1D150E] border border-[var(--color-brand-gold)]/40 text-[var(--color-brand-gold)] text-[11px] font-mono font-bold hover:bg-[var(--color-brand-gold)] hover:text-[#0E0A07] transition-all duration-300 shadow-sm"
                 >
                   <Navigation className="w-3.5 h-3.5" />
                   <span>Get Directions</span>
                   <ExternalLink className="w-3 h-3" />
-                </a>
-
-                <a
-                  href="https://www.google.com/maps/search/?api=1&query=Westend+Events+Bhangarwadi+Lonavla+Maharashtra+410401"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl bg-[#4285F4]/15 border border-[#4285F4]/40 text-[#4285F4] hover:bg-[#4285F4] hover:text-white text-[11px] font-mono font-bold transition-all duration-300 shadow-sm"
-                >
-                  <span>Google Business Profile ⭐</span>
                 </a>
               </div>
             </div>
@@ -305,25 +296,16 @@ export function Footer() {
                 />
               </div>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-1">
+              <div className="pt-1">
                 <a
                   href="https://www.google.com/maps/search/?api=1&query=Westend+Events+Gate+No+754+Balghare+Vasti+Rd+Kudalwadi+Chikhali+Pimpri+Chinchwad+Maharashtra+411062"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl bg-[#1D150E] border border-[var(--color-brand-gold)]/40 text-[var(--color-brand-gold)] text-[11px] font-mono font-bold hover:bg-[var(--color-brand-gold)] hover:text-[#0E0A07] transition-all duration-300 shadow-sm"
+                  className="w-full inline-flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl bg-[#1D150E] border border-[var(--color-brand-gold)]/40 text-[var(--color-brand-gold)] text-[11px] font-mono font-bold hover:bg-[var(--color-brand-gold)] hover:text-[#0E0A07] transition-all duration-300 shadow-sm"
                 >
                   <Navigation className="w-3.5 h-3.5" />
                   <span>Get Directions</span>
                   <ExternalLink className="w-3 h-3" />
-                </a>
-
-                <a
-                  href="https://www.google.com/maps/search/?api=1&query=Westend+Events+Gate+No+754+Balghare+Vasti+Rd+Kudalwadi+Chikhali+Pimpri+Chinchwad+Maharashtra+411062"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl bg-[#4285F4]/15 border border-[#4285F4]/40 text-[#4285F4] hover:bg-[#4285F4] hover:text-white text-[11px] font-mono font-bold transition-all duration-300 shadow-sm"
-                >
-                  <span>Google Business Profile ⭐</span>
                 </a>
               </div>
             </div>
